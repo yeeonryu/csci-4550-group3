@@ -5,15 +5,23 @@ import random
 
 import log
 import threading
+import dijkstra
 
 # if the user doesn't supply enough arguments
-if len(sys.argv) != 3:
+if len(sys.argv) != 3 and len(sys.argv) != 4:
     print("Usage: python router.py <configType> <routerName>")
     sys.exit(1)
 
 # command line
 configType = sys.argv[1]
 routerName = sys.argv[2]
+if len(sys.argv) == 4:
+    mode = sys.argv[3]
+else:
+    mode = 'static'
+if mode not in ['static', 'dijkstra']:
+    print("not valid mode")
+    sys.exit(1)
 
 # Handle invalid configuration files
 try:
@@ -30,7 +38,38 @@ if routerName not in config:
     print(f"Error: Router '{routerName}' not found in configuration.")
     sys.exit(1)
 
+graph = json.load(open('topology.json'))
+
+distances, previous = dijkstra.dijkstra(graph, routerName)
+nextRouters = dijkstra.get_next_hops(previous, routerName)
+print(nextRouters)
+
+dijkstraTable = {};
+
+for name in config:
+    if 'table' not in config[name]:
+        neighborPort = config[name]['neighbor_ports'][0]
+
+        for other in config:
+            if config[other]['local_port'] == neighborPort:
+                neighborRouter = other
+
+        if neighborRouter == routerName:
+            dijkstraTable[name] = config[name]['local_port']
+
+        else:
+            nextRouter = nextRouters.get(neighborRouter)
+            if nextRouter is None:
+                print(f"{name} can't be reached")
+            else:
+                dijkstraTable[name] = config[nextRouter]['local_port']
+print(dijkstraTable)
+
 routerInfo = config[routerName]
+
+if mode == 'dijkstra':
+    routerInfo['table'] = dijkstraTable
+
 
 lossRate = routerInfo.get('loss_rate', 0.0)
 seed = routerInfo.get('seed', 1)
