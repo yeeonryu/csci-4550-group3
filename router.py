@@ -132,12 +132,11 @@ while True:
 
         if updatedGraph != graph:
             dijkstra.dijkstra(updatedGraph, routerName)
-
-            newTable = calculate_table(updatedGraph)
+            if mode == 'dijkstra':
+                newTable = calculate_table(updatedGraph)
+                routerInfo['table'] = newTable
             newNeighbors = get_neighbor_ports(updatedGraph)
-
             graph = updatedGraph
-            routerInfo['table'] = newTable
             routerInfo['neighbor_ports'] = newNeighbors
 
             log.write(
@@ -145,11 +144,11 @@ while True:
                 'route_update',
                 None,
                 None,
-                f"topology changed; new table: {newTable}"
+                f"topology changed; new table: {routerInfo['table']}"
             )
 
             print(f"{routerName} topology updated")
-            print(f"{routerName} forwarding table: {newTable}")
+            print(f"{routerName} forwarding table: {routerInfo['table']}")
             print(f"{routerName} neighbors: {newNeighbors}")
 
     except (OSError, ValueError, json.JSONDecodeError) as e:
