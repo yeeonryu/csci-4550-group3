@@ -1,16 +1,16 @@
 {
     "routerA": {
-        "routerC": 1
+        "routerC": 2
     },
     "routerB": {
         "routerD": 1
     },
     "routerC": {
-        "routerA": 1,
-        "routerD": 1
+        "routerA": 2,
+        "routerD": 2
     },
     "routerD": {
         "routerB": 1,
-        "routerC": 1
+        "routerC": 2
     }
 }
