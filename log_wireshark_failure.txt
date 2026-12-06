@@ -1,0 +1,255 @@
+hostOne, send, hostOne, hostTwo, probe, 8, 0, 3333, no issue, probe sent, 1796582469.770057, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 0, 4444, no issue with forward, 1796582469.770319, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 0, 6666, no issue with forward, 1796582469.7705338, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 0, 2222, no issue with forward, 1796582469.770725, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 0, None, no issue, packet received, 1796582469.77085, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 0, 6666, no issue, echo sent, 1796582469.7709749, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 0, 4444, no issue with forward, 1796582469.771074, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 0, 3333, no issue with forward, 1796582469.7711658, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 0, 1111, no issue with forward, 1796582469.771276, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 0, 3333, echo received in 1.382 ms, 1796582469.771339, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 1, 3333, no issue, probe sent, 1796582470.281644, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 1, 4444, no issue with forward, 1796582470.282207, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 1, 6666, no issue with forward, 1796582470.283232, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 1, 2222, no issue with forward, 1796582470.2847202, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 1, None, no issue, packet received, 1796582470.285001, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 1, 6666, no issue, echo sent, 1796582470.285374, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 1, 4444, no issue with forward, 1796582470.285831, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 1, 3333, no issue with forward, 1796582470.28614, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 1, 1111, no issue with forward, 1796582470.2864, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 1, 3333, echo received in 5.165 ms, 1796582470.286541, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 2, 3333, no issue, probe sent, 1796582470.798317, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 2, 4444, no issue with forward, 1796582470.7988539, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 2, 6666, no issue with forward, 1796582470.799335, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 2, 2222, no issue with forward, 1796582470.799654, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 2, None, no issue, packet received, 1796582470.799781, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 2, 6666, no issue, echo sent, 1796582470.799917, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 2, 4444, no issue with forward, 1796582470.800205, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 2, 3333, no issue with forward, 1796582470.800389, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 2, 1111, no issue with forward, 1796582470.800705, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 2, 3333, echo received in 2.799 ms, 1796582470.800906, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 3, 3333, no issue, probe sent, 1796582471.312384, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 3, 4444, no issue with forward, 1796582471.312743, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 3, 6666, no issue with forward, 1796582471.313084, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 3, 2222, no issue with forward, 1796582471.313566, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 3, None, no issue, packet received, 1796582471.313972, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 3, 6666, no issue, echo sent, 1796582471.3142872, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 3, 4444, no issue with forward, 1796582471.3145401, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 3, 3333, no issue with forward, 1796582471.3148549, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 3, 1111, no issue with forward, 1796582471.315182, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 3, 3333, echo received in 3.107 ms, 1796582471.3154418, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 4, 3333, no issue, probe sent, 1796582471.777357, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 4, 4444, no issue with forward, 1796582471.7777338, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 4, 6666, no issue with forward, 1796582471.778021, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 4, 2222, no issue with forward, 1796582471.7782989, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 4, None, no issue, packet received, 1796582471.778431, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 4, 6666, no issue, echo sent, 1796582471.778593, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 4, 4444, no issue with forward, 1796582471.778752, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 4, 3333, no issue with forward, 1796582471.7788968, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 4, 1111, no issue with forward, 1796582471.779043, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 4, 3333, echo received in 1.991 ms, 1796582471.7791202, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 5, 3333, no issue, probe sent, 1796582472.29025, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 5, 4444, no issue with forward, 1796582472.290556, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 5, 6666, no issue with forward, 1796582472.290812, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 5, 2222, no issue with forward, 1796582472.291061, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 5, None, no issue, packet received, 1796582472.291171, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 5, 6666, no issue, echo sent, 1796582472.291327, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 5, 4444, no issue with forward, 1796582472.291544, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 5, 3333, no issue with forward, 1796582472.29168, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 5, 1111, no issue with forward, 1796582472.2918358, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 5, 3333, echo received in 1.814 ms, 1796582472.291911, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 6, 3333, no issue, probe sent, 1796582472.804093, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 6, 4444, no issue with forward, 1796582472.804379, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 6, 6666, no issue with forward, 1796582472.8047092, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 6, 2222, no issue with forward, 1796582472.804975, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 6, None, no issue, packet received, 1796582472.805077, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 6, 6666, no issue, echo sent, 1796582472.805228, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 6, 4444, no issue with forward, 1796582472.8053482, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 6, 3333, no issue with forward, 1796582472.8054972, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 6, 1111, no issue with forward, 1796582472.805668, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 6, 3333, echo received in 1.739 ms, 1796582472.805742, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 7, 3333, no issue, probe sent, 1796582473.3172421, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 7, 4444, no issue with forward, 1796582473.317634, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 7, 6666, no issue with forward, 1796582473.3180091, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 7, 2222, no issue with forward, 1796582473.318292, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 7, None, no issue, packet received, 1796582473.318433, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 7, 6666, no issue, echo sent, 1796582473.318645, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 7, 4444, no issue with forward, 1796582473.3188531, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 7, 3333, no issue with forward, 1796582473.3190331, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 7, 1111, no issue with forward, 1796582473.319245, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 7, 3333, echo received in 2.301 ms, 1796582473.319375, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 8, 3333, no issue, probe sent, 1796582473.7818398, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 8, 4444, no issue with forward, 1796582473.782155, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 8, 6666, no issue with forward, 1796582473.7824872, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 8, 2222, no issue with forward, 1796582473.7831638, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 8, None, no issue, packet received, 1796582473.7832398, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 8, 6666, no issue, echo sent, 1796582473.7837708, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 8, 4444, no issue with forward, 1796582473.78413, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 8, 3333, no issue with forward, 1796582473.784346, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 8, 1111, no issue with forward, 1796582473.784584, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 8, 3333, echo received in 3.043 ms, 1796582473.7847009, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 9, 3333, no issue, probe sent, 1796582474.295583, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 9, 4444, no issue with forward, 1796582474.2958221, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 9, 6666, no issue with forward, 1796582474.296042, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 9, 2222, no issue with forward, 1796582474.296248, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 9, None, no issue, packet received, 1796582474.2963378, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 9, 6666, no issue, echo sent, 1796582474.29647, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 9, 4444, no issue with forward, 1796582474.2966678, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 9, 3333, no issue with forward, 1796582474.296792, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 9, 1111, no issue with forward, 1796582474.2969851, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 9, 3333, echo received in 1.598 ms, 1796582474.297035, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 10, 3333, no issue, probe sent, 1796582474.808861, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 10, 4444, no issue with forward, 1796582474.809223, wireshark-dijkstra-fail
+routerB, forward, hostOne, hostTwo, probe, 6, 10, 6666, no issue with forward, 1796582474.8094962, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 10, 2222, no issue with forward, 1796582474.809668, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 10, None, no issue, packet received, 1796582474.809788, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 10, 6666, no issue, echo sent, 1796582474.8099918, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 10, 4444, no issue with forward, 1796582474.810117, wireshark-dijkstra-fail
+routerB, forward, hostTwo, hostOne, echo, 6, 10, 3333, no issue with forward, 1796582474.810305, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 10, 1111, no issue with forward, 1796582474.8105128, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 10, 3333, echo received in 1.867 ms, 1796582474.810606, wireshark-dijkstra-fail
+routerC, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796582474.954031, wireshark-dijkstra-fail
+routerD, route_update, , , , , , None, topology changed; new table: {'hostOne': 5555, 'hostTwo': 2222}, 1796582475.0115688, wireshark-dijkstra-fail
+routerB, route_update, , , , , , None, topology changed; new table: {'hostOne': 6666, 'hostTwo': 6666}, 1796582475.011801, wireshark-dijkstra-fail
+routerA, route_update, , , , , , None, topology changed; new table: {'hostOne': 1111, 'hostTwo': 5555}, 1796582475.011858, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 11, 3333, no issue, probe sent, 1796582475.2721019, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 11, 5555, no issue with forward, 1796582475.272395, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 11, 6666, no issue with forward, 1796582475.272749, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 11, 2222, no issue with forward, 1796582475.273039, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 11, None, no issue, packet received, 1796582475.2731872, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 11, 6666, no issue, echo sent, 1796582475.273352, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 11, 5555, no issue with forward, 1796582475.273505, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 11, 3333, no issue with forward, 1796582475.273669, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 11, 1111, no issue with forward, 1796582475.273814, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 11, 3333, echo received in 1.883 ms, 1796582475.273886, wireshark-dijkstra-fail
+hostOne, recovery, hostTwo, hostOne, echo, 5, 11, None, alternate path recovery in 0.329997 seconds, 1796582475.2742882, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 12, 3333, no issue, probe sent, 1796582475.7874482, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 12, 5555, no issue with forward, 1796582475.7876768, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 12, 6666, no issue with forward, 1796582475.788159, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 12, 2222, no issue with forward, 1796582475.788445, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 12, None, no issue, packet received, 1796582475.788668, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 12, 6666, no issue, echo sent, 1796582475.788927, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 12, 5555, no issue with forward, 1796582475.789204, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 12, 3333, no issue with forward, 1796582475.789383, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 12, 1111, no issue with forward, 1796582475.7896461, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 12, 3333, echo received in 2.487 ms, 1796582475.789782, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 13, 3333, no issue, probe sent, 1796582476.303226, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 13, 5555, no issue with forward, 1796582476.303713, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 13, 6666, no issue with forward, 1796582476.304103, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 13, 2222, no issue with forward, 1796582476.3043, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 13, None, no issue, packet received, 1796582476.304428, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 13, 6666, no issue, echo sent, 1796582476.3045802, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 13, 5555, no issue with forward, 1796582476.3047822, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 13, 3333, no issue with forward, 1796582476.305025, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 13, 1111, no issue with forward, 1796582476.3053188, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 13, 3333, echo received in 2.430 ms, 1796582476.305409, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 14, 3333, no issue, probe sent, 1796582476.816886, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 14, 5555, no issue with forward, 1796582476.8172219, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 14, 6666, no issue with forward, 1796582476.817661, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 14, 2222, no issue with forward, 1796582476.818113, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 14, None, no issue, packet received, 1796582476.818264, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 14, 6666, no issue, echo sent, 1796582476.818603, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 14, 5555, no issue with forward, 1796582476.818806, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 14, 3333, no issue with forward, 1796582476.819131, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 14, 1111, no issue with forward, 1796582476.819687, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 14, 3333, echo received in 3.161 ms, 1796582476.81982, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 15, 3333, no issue, probe sent, 1796582477.2813709, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 15, 5555, no issue with forward, 1796582477.281713, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 15, 6666, no issue with forward, 1796582477.2820008, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 15, 2222, no issue with forward, 1796582477.282183, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 15, None, no issue, packet received, 1796582477.2822862, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 15, 6666, no issue, echo sent, 1796582477.2824268, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 15, 5555, no issue with forward, 1796582477.282547, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 15, 3333, no issue with forward, 1796582477.282975, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 15, 1111, no issue with forward, 1796582477.283274, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 15, 3333, echo received in 2.252 ms, 1796582477.283484, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 16, 3333, no issue, probe sent, 1796582477.7980149, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 16, 5555, no issue with forward, 1796582477.798474, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 16, 6666, no issue with forward, 1796582477.7989702, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 16, 2222, no issue with forward, 1796582477.799621, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 16, None, no issue, packet received, 1796582477.799805, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 16, 6666, no issue, echo sent, 1796582477.800438, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 16, 5555, no issue with forward, 1796582477.800799, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 16, 3333, no issue with forward, 1796582477.801488, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 16, 1111, no issue with forward, 1796582477.801832, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 16, 3333, echo received in 4.124 ms, 1796582477.801992, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 17, 3333, no issue, probe sent, 1796582478.314348, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 17, 5555, no issue with forward, 1796582478.314647, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 17, 6666, no issue with forward, 1796582478.314928, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 17, 2222, no issue with forward, 1796582478.315212, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 17, None, no issue, packet received, 1796582478.315402, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 17, 6666, no issue, echo sent, 1796582478.315656, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 17, 5555, no issue with forward, 1796582478.3157928, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 17, 3333, no issue with forward, 1796582478.3159711, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 17, 1111, no issue with forward, 1796582478.3161442, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 17, 3333, echo received in 2.062 ms, 1796582478.316227, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 18, 3333, no issue, probe sent, 1796582478.778761, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 18, 5555, no issue with forward, 1796582478.779045, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 18, 6666, no issue with forward, 1796582478.779368, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 18, 2222, no issue with forward, 1796582478.77968, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 18, None, no issue, packet received, 1796582478.779837, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 18, 6666, no issue, echo sent, 1796582478.780044, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 18, 5555, no issue with forward, 1796582478.780215, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 18, 3333, no issue with forward, 1796582478.780575, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 18, 1111, no issue with forward, 1796582478.780849, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 18, 3333, echo received in 2.369 ms, 1796582478.7810292, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 19, 3333, no issue, probe sent, 1796582479.294537, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 19, 5555, no issue with forward, 1796582479.294868, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 19, 6666, no issue with forward, 1796582479.2952042, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 19, 2222, no issue with forward, 1796582479.2955148, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 19, None, no issue, packet received, 1796582479.295682, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 19, 6666, no issue, echo sent, 1796582479.2958689, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 19, 5555, no issue with forward, 1796582479.296045, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 19, 3333, no issue with forward, 1796582479.2962282, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 19, 1111, no issue with forward, 1796582479.2965062, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 19, 3333, echo received in 2.248 ms, 1796582479.2966368, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 20, 3333, no issue, probe sent, 1796582479.808914, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 20, 5555, no issue with forward, 1796582479.809301, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 20, 6666, no issue with forward, 1796582479.809717, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 20, 2222, no issue with forward, 1796582479.810019, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 20, None, no issue, packet received, 1796582479.810187, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 20, 6666, no issue, echo sent, 1796582479.8103738, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 20, 5555, no issue with forward, 1796582479.810533, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 20, 3333, no issue with forward, 1796582479.810687, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 20, 1111, no issue with forward, 1796582479.8108811, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 20, 3333, echo received in 2.270 ms, 1796582479.811043, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 21, 3333, no issue, probe sent, 1796582480.272042, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 21, 5555, no issue with forward, 1796582480.2722812, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 21, 6666, no issue with forward, 1796582480.272495, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 21, 2222, no issue with forward, 1796582480.272759, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 21, None, no issue, packet received, 1796582480.2729018, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 21, 6666, no issue, echo sent, 1796582480.2730849, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 21, 5555, no issue with forward, 1796582480.273227, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 21, 3333, no issue with forward, 1796582480.273367, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 21, 1111, no issue with forward, 1796582480.2735841, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 21, 3333, echo received in 1.733 ms, 1796582480.2736719, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 22, 3333, no issue, probe sent, 1796582480.787065, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 22, 5555, no issue with forward, 1796582480.7873862, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 22, 6666, no issue with forward, 1796582480.787689, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 22, 2222, no issue with forward, 1796582480.787877, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 22, None, no issue, packet received, 1796582480.787998, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 22, 6666, no issue, echo sent, 1796582480.788179, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 22, 5555, no issue with forward, 1796582480.7883909, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 22, 3333, no issue with forward, 1796582480.788605, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 22, 1111, no issue with forward, 1796582480.78883, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 22, 3333, echo received in 2.135 ms, 1796582480.7889862, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 23, 3333, no issue, probe sent, 1796582481.302568, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 23, 5555, no issue with forward, 1796582481.302751, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 23, 6666, no issue with forward, 1796582481.302906, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 23, 2222, no issue with forward, 1796582481.303047, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 23, None, no issue, packet received, 1796582481.303112, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 23, 6666, no issue, echo sent, 1796582481.303193, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 23, 5555, no issue with forward, 1796582481.3032691, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 23, 3333, no issue with forward, 1796582481.303348, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 23, 1111, no issue with forward, 1796582481.3034382, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 23, 3333, echo received in 0.996 ms, 1796582481.303492, wireshark-dijkstra-fail
+hostOne, send, hostOne, hostTwo, probe, 8, 24, 3333, no issue, probe sent, 1796582481.814005, wireshark-dijkstra-fail
+routerA, forward, hostOne, hostTwo, probe, 7, 24, 5555, no issue with forward, 1796582481.814312, wireshark-dijkstra-fail
+routerC, forward, hostOne, hostTwo, probe, 6, 24, 6666, no issue with forward, 1796582481.81457, wireshark-dijkstra-fail
+routerD, forward, hostOne, hostTwo, probe, 5, 24, 2222, no issue with forward, 1796582481.8147871, wireshark-dijkstra-fail
+hostTwo, receive, hostOne, hostTwo, probe, 5, 24, None, no issue, packet received, 1796582481.814893, wireshark-dijkstra-fail
+hostTwo, send, hostTwo, hostOne, echo, 8, 24, 6666, no issue, echo sent, 1796582481.815039, wireshark-dijkstra-fail
+routerD, forward, hostTwo, hostOne, echo, 7, 24, 5555, no issue with forward, 1796582481.815153, wireshark-dijkstra-fail
+routerC, forward, hostTwo, hostOne, echo, 6, 24, 3333, no issue with forward, 1796582481.815284, wireshark-dijkstra-fail
+routerA, forward, hostTwo, hostOne, echo, 5, 24, 1111, no issue with forward, 1796582481.81544, wireshark-dijkstra-fail
+hostOne, receive, hostTwo, hostOne, echo, 5, 24, 3333, echo received in 1.774 ms, 1796582481.815524, wireshark-dijkstra-fail
