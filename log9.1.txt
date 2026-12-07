@@ -1,0 +1,1189 @@
+hostOne, send, hostOne, hostTwo, probe, 8, 0, 3333, no issue, probe sent, 1796616502.822236, static-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 0, 4444, no issue with forward, 1796616502.8227355, static-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 0, 6666, no issue with forward, 1796616502.8232949, static-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 0, 2222, no issue with forward, 1796616502.8236282, static-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 0, None, no issue, packet received, 1796616502.8238015, static-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 0, 6666, no issue, echo sent, 1796616502.8243577, static-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 0, 4444, no issue with forward, 1796616502.8247578, static-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 0, 3333, no issue with forward, 1796616502.825128, static-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 0, 3333, echo received in 3.689 ms, 1796616502.826693, static-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 0, 1111, no issue with forward, 1796616502.8268654, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 1, 3333, no issue, probe sent, 1796616503.329967, static-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 1, 4444, no issue with forward, 1796616503.330424, static-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 1, 6666, no issue with forward, 1796616503.3308086, static-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 1, 2222, no issue with forward, 1796616503.3314023, static-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 1, None, no issue, packet received, 1796616503.3315637, static-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 1, 6666, no issue, echo sent, 1796616503.3320813, static-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 1, 4444, no issue with forward, 1796616503.3324068, static-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 1, 3333, no issue with forward, 1796616503.3326797, static-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 1, 1111, no issue with forward, 1796616503.3331487, static-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 1, 3333, echo received in 3.730 ms, 1796616503.3331652, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 2, 3333, no issue, probe sent, 1796616503.8329647, static-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 2, 4444, no issue with forward, 1796616503.833682, static-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 2, 6666, no issue with forward, 1796616503.8336973, static-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 2, None, no issue, packet received, 1796616503.8341796, static-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 2, 6666, no issue, echo sent, 1796616503.8346121, static-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 2, 4444, no issue with forward, 1796616503.8349934, static-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 2, 3333, no issue with forward, 1796616503.8353946, static-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 2, 1111, no issue with forward, 1796616503.835752, static-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 2, 3333, echo received in 3.158 ms, 1796616503.8367734, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 3, 3333, no issue, probe sent, 1796616504.3423479, static-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 3, 4444, no issue with forward, 1796616504.3429232, static-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 3, 6666, no issue with forward, 1796616504.3434436, static-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 3, 2222, no issue with forward, 1796616504.3440871, static-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 3, None, no issue, packet received, 1796616504.344509, static-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 3, 6666, no issue, echo sent, 1796616504.3451579, static-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 3, 4444, no issue with forward, 1796616504.3455331, static-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 3, 3333, no issue with forward, 1796616504.3461304, static-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 3, 1111, no issue with forward, 1796616504.3466043, static-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 3, 3333, echo received in 4.509 ms, 1796616504.3470073, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 4, 3333, no issue, probe sent, 1796616504.8430314, static-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 4, 4444, no issue with forward, 1796616504.8434324, static-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 4, 6666, no issue with forward, 1796616504.843901, static-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 4, 2222, no issue with forward, 1796616504.8444755, static-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 4, None, no issue, packet received, 1796616504.8445213, static-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 4, 6666, no issue, echo sent, 1796616504.845241, static-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 4, 4444, no issue with forward, 1796616504.84555, static-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 4, 3333, no issue with forward, 1796616504.8460364, static-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 4, 1111, no issue with forward, 1796616504.8463902, static-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 4, 3333, echo received in 3.615 ms, 1796616504.8465264, static-failure-01
+routerC, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796616504.8908038, static-failure-01
+routerD, route_update, , , , , , None, topology changed; new table: {'hostOne': 4444, 'hostTwo': 2222}, 1796616505.0458245, static-failure-01
+routerA, route_update, , , , , , None, topology changed; new table: {'hostOne': 1111, 'hostTwo': 4444}, 1796616505.0619411, static-failure-01
+routerB, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796616505.0624814, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 5, 3333, no issue, probe sent, 1796616505.3429646, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 5, 4444, not a neighbor port, 1796616505.3433225, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 6, 3333, no issue, probe sent, 1796616505.8394718, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 6, 4444, not a neighbor port, 1796616505.8398433, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 7, 3333, no issue, probe sent, 1796616506.3398962, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 7, 4444, not a neighbor port, 1796616506.340217, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 5, None, no echo, 1796616506.3996952, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 8, 3333, no issue, probe sent, 1796616506.838395, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 8, 4444, not a neighbor port, 1796616506.8385627, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 6, None, no echo, 1796616506.900726, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 9, 3333, no issue, probe sent, 1796616507.3363883, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 9, 4444, not a neighbor port, 1796616507.3368485, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 7, None, no echo, 1796616507.3975687, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 10, 3333, no issue, probe sent, 1796616507.8360648, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 10, 4444, not a neighbor port, 1796616507.8365014, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 8, None, no echo, 1796616507.8983097, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 9, None, no echo, 1796616508.3364158, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 11, 3333, no issue, probe sent, 1796616508.3383224, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 11, 4444, not a neighbor port, 1796616508.3391051, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 10, None, no echo, 1796616508.844266, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 12, 3333, no issue, probe sent, 1796616508.845147, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 12, 4444, not a neighbor port, 1796616508.8455305, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 11, None, no echo, 1796616509.3435566, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 13, 3333, no issue, probe sent, 1796616509.3449535, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 13, 4444, not a neighbor port, 1796616509.3456483, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 14, 3333, no issue, probe sent, 1796616509.8388503, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 14, 4444, not a neighbor port, 1796616509.8391879, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 12, None, no echo, 1796616509.9014182, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 15, 3333, no issue, probe sent, 1796616510.3415613, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 15, 4444, not a neighbor port, 1796616510.3421898, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 13, None, no echo, 1796616510.402415, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 14, None, no echo, 1796616510.8426063, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 16, 3333, no issue, probe sent, 1796616510.8433762, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 16, 4444, not a neighbor port, 1796616510.8437006, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 15, None, no echo, 1796616511.3448012, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 17, 3333, no issue, probe sent, 1796616511.3454225, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 17, 4444, not a neighbor port, 1796616511.3458104, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 16, None, no echo, 1796616511.8470407, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 18, 3333, no issue, probe sent, 1796616511.84789, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 18, 4444, not a neighbor port, 1796616511.848228, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 17, None, no echo, 1796616512.3492944, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 19, 3333, no issue, probe sent, 1796616512.3505933, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 19, 4444, not a neighbor port, 1796616512.3512216, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 18, None, no echo, 1796616512.8509705, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 20, 3333, no issue, probe sent, 1796616512.8518867, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 20, 4444, not a neighbor port, 1796616512.852256, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 19, None, no echo, 1796616513.3525312, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 21, 3333, no issue, probe sent, 1796616513.3535438, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 21, 4444, not a neighbor port, 1796616513.3537743, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 20, None, no echo, 1796616513.858278, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 22, 3333, no issue, probe sent, 1796616513.859398, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 22, 4444, not a neighbor port, 1796616513.8599765, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 21, None, no echo, 1796616514.3645551, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 23, 3333, no issue, probe sent, 1796616514.3654199, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 23, 4444, not a neighbor port, 1796616514.3657558, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 22, None, no echo, 1796616514.866363, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 24, 3333, no issue, probe sent, 1796616514.8680592, static-failure-01
+routerA, drop, hostOne, hostTwo, probe, 7, 24, 4444, not a neighbor port, 1796616514.8686244, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 23, None, no echo, 1796616515.3687766, static-failure-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 24, None, no echo, 1796616515.8725967, static-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 0, 3333, no issue, probe sent, 1796616545.5317307, static-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 0, 4444, no issue with forward, 1796616545.5322785, static-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 0, 6666, no issue with forward, 1796616545.532835, static-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 0, 2222, no issue with forward, 1796616545.5333416, static-failure-02
+
+hostTwo, send, hostTwo, hostOne, echo, 8, 0, 6666, no issue, echo sent, 1796616545.5338101, static-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 0, 4444, no issue with forward, 1796616545.5341907, static-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 0, 3333, no issue with forward, 1796616545.5345678, static-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 0, 1111, no issue with forward, 1796616545.5350866, static-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 0, 3333, echo received in 3.694 ms, 1796616545.5352364, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 1, 3333, no issue, probe sent, 1796616546.0870104, static-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 1, 4444, no issue with forward, 1796616546.087499, static-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 1, 6666, no issue with forward, 1796616546.0880535, static-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 1, None, no issue, packet received, 1796616546.08852, static-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 1, 2222, no issue with forward, 1796616546.0885925, static-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 1, 6666, no issue, echo sent, 1796616546.0889704, static-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 1, 4444, no issue with forward, 1796616546.089368, static-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 1, 3333, no issue with forward, 1796616546.0898492, static-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 1, 1111, no issue with forward, 1796616546.0901973, static-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 1, 3333, echo received in 3.592 ms, 1796616546.0903175, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 2, 3333, no issue, probe sent, 1796616546.587517, static-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 2, 4444, no issue with forward, 1796616546.5879345, static-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 2, 6666, no issue with forward, 1796616546.5882638, static-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 2, 2222, no issue with forward, 1796616546.5887384, static-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 2, None, no issue, packet received, 1796616546.588782, static-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 2, 6666, no issue, echo sent, 1796616546.5892112, static-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 2, 4444, no issue with forward, 1796616546.5896063, static-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 2, 3333, no issue with forward, 1796616546.5901062, static-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 2, 1111, no issue with forward, 1796616546.5905285, static-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 2, 3333, echo received in 3.296 ms, 1796616546.5906806, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 3, 3333, no issue, probe sent, 1796616547.0878541, static-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 3, 4444, no issue with forward, 1796616547.088205, static-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 3, 6666, no issue with forward, 1796616547.088656, static-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 3, 2222, no issue with forward, 1796616547.089118, static-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 3, None, no issue, packet received, 1796616547.0892549, static-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 3, 6666, no issue, echo sent, 1796616547.089704, static-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 3, 4444, no issue with forward, 1796616547.0899644, static-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 3, 3333, no issue with forward, 1796616547.0903244, static-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 3, 3333, echo received in 3.020 ms, 1796616547.0906463, static-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 3, 1111, no issue with forward, 1796616547.0908165, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 4, 3333, no issue, probe sent, 1796616547.5328364, static-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 4, 4444, no issue with forward, 1796616547.533261, static-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 4, 6666, no issue with forward, 1796616547.53365, static-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 4, None, no issue, packet received, 1796616547.5341303, static-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 4, 6666, no issue, echo sent, 1796616547.5346625, static-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 4, 4444, no issue with forward, 1796616547.535045, static-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 4, 3333, no issue with forward, 1796616547.5354507, static-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 4, 1111, no issue with forward, 1796616547.535895, static-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 4, 3333, echo received in 3.227 ms, 1796616547.5359793, static-failure-02
+routerC, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796616547.6744037, static-failure-02
+routerD, route_update, , , , , , None, topology changed; new table: {'hostOne': 4444, 'hostTwo': 2222}, 1796616547.7368302, static-failure-02
+routerB, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796616547.737062, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 5, 3333, no issue, probe sent, 1796616548.0326853, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 5, 4444, not a neighbor port, 1796616548.0332413, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 6, 3333, no issue, probe sent, 1796616548.535981, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 6, 4444, not a neighbor port, 1796616548.5362751, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 7, 3333, no issue, probe sent, 1796616549.0334282, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 7, 4444, not a neighbor port, 1796616549.033917, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 5, None, no echo, 1796616549.0947108, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 8, 3333, no issue, probe sent, 1796616549.5325983, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 8, 4444, not a neighbor port, 1796616549.5329962, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 6, None, no echo, 1796616549.5948615, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 7, None, no echo, 1796616550.0370884, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 9, 3333, no issue, probe sent, 1796616550.0380664, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 9, 4444, not a neighbor port, 1796616550.0382633, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 8, None, no echo, 1796616550.5393722, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 10, 3333, no issue, probe sent, 1796616550.5407634, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 10, 4444, not a neighbor port, 1796616550.54137, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 9, None, no echo, 1796616551.0432494, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 11, 3333, no issue, probe sent, 1796616551.044019, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 11, 4444, not a neighbor port, 1796616551.0444045, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 10, None, no echo, 1796616551.546497, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 12, 3333, no issue, probe sent, 1796616551.5471258, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 12, 4444, not a neighbor port, 1796616551.5473878, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 11, None, no echo, 1796616552.0463145, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 13, 3333, no issue, probe sent, 1796616552.0475302, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 13, 4444, not a neighbor port, 1796616552.0478404, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 12, None, no echo, 1796616552.5490706, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 14, 3333, no issue, probe sent, 1796616552.55004, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 14, 4444, not a neighbor port, 1796616552.5503547, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 13, None, no echo, 1796616553.0485036, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 15, 3333, no issue, probe sent, 1796616553.0492673, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 15, 4444, not a neighbor port, 1796616553.0496593, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 16, 3333, no issue, probe sent, 1796616553.5473087, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 16, 4444, not a neighbor port, 1796616553.5476377, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 14, None, no echo, 1796616553.609354, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 15, None, no echo, 1796616554.0502942, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 17, 3333, no issue, probe sent, 1796616554.0511477, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 17, 4444, not a neighbor port, 1796616554.0514822, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 16, None, no echo, 1796616554.5544982, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 18, 3333, no issue, probe sent, 1796616554.5553205, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 18, 4444, not a neighbor port, 1796616554.5556943, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 17, None, no echo, 1796616555.0530279, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 19, 3333, no issue, probe sent, 1796616555.0540106, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 19, 4444, not a neighbor port, 1796616555.0543501, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 18, None, no echo, 1796616555.5594544, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 20, 3333, no issue, probe sent, 1796616555.561263, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 20, 4444, not a neighbor port, 1796616555.561824, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 19, None, no echo, 1796616556.0565298, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 21, 3333, no issue, probe sent, 1796616556.058282, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 21, 4444, not a neighbor port, 1796616556.0589101, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 22, 3333, no issue, probe sent, 1796616556.558637, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 22, 4444, not a neighbor port, 1796616556.5590668, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 20, None, no echo, 1796616556.6223083, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 21, None, no echo, 1796616557.0625443, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 23, 3333, no issue, probe sent, 1796616557.0636208, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 23, 4444, not a neighbor port, 1796616557.0640068, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 22, None, no echo, 1796616557.5664878, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 24, 3333, no issue, probe sent, 1796616557.567185, static-failure-02
+routerA, drop, hostOne, hostTwo, probe, 7, 24, 4444, not a neighbor port, 1796616557.5674639, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 23, None, no echo, 1796616558.0685322, static-failure-02
+hostOne, timeout, hostOne, hostTwo, probe, 8, 24, None, no echo, 1796616558.5721297, static-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 0, 3333, no issue, probe sent, 1796616562.6806295, static-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 0, 4444, no issue with forward, 1796616562.6811712, static-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 0, 6666, no issue with forward, 1796616562.6816356, static-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 0, 2222, no issue with forward, 1796616562.6823418, static-failure-03
+3
+hostTwo, send, hostTwo, hostOne, echo, 8, 0, 6666, no issue, echo sent, 1796616562.6828227, static-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 0, 4444, no issue with forward, 1796616562.6831825, static-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 0, 3333, no issue with forward, 1796616562.6835175, static-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 0, 1111, no issue with forward, 1796616562.6838672, static-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 0, 3333, echo received in 3.721 ms, 1796616562.6840496, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 1, 3333, no issue, probe sent, 1796616563.2350156, static-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 1, 4444, no issue with forward, 1796616563.235469, static-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 1, 6666, no issue with forward, 1796616563.2358532, static-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 1, 2222, no issue with forward, 1796616563.236213, static-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 1, None, no issue, packet received, 1796616563.2367117, static-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 1, 6666, no issue, echo sent, 1796616563.237279, static-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 1, 4444, no issue with forward, 1796616563.237651, static-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 1, 3333, no issue with forward, 1796616563.2381508, static-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 1, 1111, no issue with forward, 1796616563.2387373, static-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 1, 3333, echo received in 4.497 ms, 1796616563.2395597, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 2, 3333, no issue, probe sent, 1796616563.7311416, static-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 2, 4444, no issue with forward, 1796616563.7315998, static-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 2, 6666, no issue with forward, 1796616563.7319922, static-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 2, 2222, no issue with forward, 1796616563.7323747, static-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 2, None, no issue, packet received, 1796616563.7326064, static-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 2, 6666, no issue, echo sent, 1796616563.733073, static-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 2, 4444, no issue with forward, 1796616563.733534, static-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 2, 3333, no issue with forward, 1796616563.733778, static-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 2, 1111, no issue with forward, 1796616563.734337, static-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 2, 3333, echo received in 3.290 ms, 1796616563.734491, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 3, 3333, no issue, probe sent, 1796616564.2372444, static-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 3, 4444, no issue with forward, 1796616564.2383225, static-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 3, 6666, no issue with forward, 1796616564.2388234, static-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 3, 2222, no issue with forward, 1796616564.239131, static-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 3, None, no issue, packet received, 1796616564.239596, static-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 3, 6666, no issue, echo sent, 1796616564.2400632, static-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 3, 4444, no issue with forward, 1796616564.2402904, static-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 3, 3333, no issue with forward, 1796616564.2407439, static-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 3, 1111, no issue with forward, 1796616564.2410927, static-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 3, 3333, echo received in 4.197 ms, 1796616564.2411172, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 4, 3333, no issue, probe sent, 1796616564.7386956, static-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 4, 4444, no issue with forward, 1796616564.7391303, static-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 4, 6666, no issue with forward, 1796616564.7395744, static-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 4, 2222, no issue with forward, 1796616564.7407176, static-failure-03
+03
+hostTwo, send, hostTwo, hostOne, echo, 8, 4, 6666, no issue, echo sent, 1796616564.7413023, static-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 4, 4444, no issue with forward, 1796616564.7416592, static-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 4, 3333, no issue with forward, 1796616564.7420092, static-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 4, 1111, no issue with forward, 1796616564.7421598, static-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 4, 3333, echo received in 3.804 ms, 1796616564.742374, static-failure-03
+routerC, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796616564.8335705, static-failure-03
+routerA, route_update, , , , , , None, topology changed; new table: {'hostOne': 1111, 'hostTwo': 4444}, 1796616564.9554856, static-failure-03
+routerB, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796616564.955877, static-failure-03
+
+hostOne, send, hostOne, hostTwo, probe, 8, 5, 3333, no issue, probe sent, 1796616565.240741, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 5, 4444, not a neighbor port, 1796616565.2411075, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 6, 3333, no issue, probe sent, 1796616565.7419603, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 6, 4444, not a neighbor port, 1796616565.7422016, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 5, None, no echo, 1796616566.2410047, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 7, 3333, no issue, probe sent, 1796616566.2420886, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 7, 4444, not a neighbor port, 1796616566.2427106, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 8, 3333, no issue, probe sent, 1796616566.6836119, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 8, 4444, not a neighbor port, 1796616566.683906, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 6, None, no echo, 1796616566.7451909, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 9, 3333, no issue, probe sent, 1796616567.1869128, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 9, 4444, not a neighbor port, 1796616567.1872783, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 7, None, no echo, 1796616567.2494166, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 8, None, no echo, 1796616567.6885934, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 10, 3333, no issue, probe sent, 1796616567.6897635, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 10, 4444, not a neighbor port, 1796616567.690323, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 9, None, no echo, 1796616568.191436, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 11, 3333, no issue, probe sent, 1796616568.192359, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 11, 4444, not a neighbor port, 1796616568.1926963, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 12, 3333, no issue, probe sent, 1796616568.6886826, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 12, 4444, not a neighbor port, 1796616568.6890326, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 10, None, no echo, 1796616568.7492225, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 13, 3333, no issue, probe sent, 1796616569.1878734, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 13, 4444, not a neighbor port, 1796616569.1887913, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 11, None, no echo, 1796616569.249549, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 12, None, no echo, 1796616569.6887765, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 14, 3333, no issue, probe sent, 1796616569.6898146, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 14, 4444, not a neighbor port, 1796616569.6903253, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 13, None, no echo, 1796616570.1903663, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 15, 3333, no issue, probe sent, 1796616570.1913552, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 15, 4444, not a neighbor port, 1796616570.1915703, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 14, None, no echo, 1796616570.6922185, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 16, 3333, no issue, probe sent, 1796616570.6932516, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 16, 4444, not a neighbor port, 1796616570.6936543, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 15, None, no echo, 1796616571.1957881, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 17, 3333, no issue, probe sent, 1796616571.196409, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 17, 4444, not a neighbor port, 1796616571.1970825, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 16, None, no echo, 1796616571.6952758, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 18, 3333, no issue, probe sent, 1796616571.6961417, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 18, 4444, not a neighbor port, 1796616571.6966028, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 19, 3333, no issue, probe sent, 1796616572.1950376, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 19, 4444, not a neighbor port, 1796616572.1952438, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 17, None, no echo, 1796616572.256427, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 18, None, no echo, 1796616572.6969745, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 20, 3333, no issue, probe sent, 1796616572.6976416, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 20, 4444, not a neighbor port, 1796616572.698047, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 19, None, no echo, 1796616573.2006788, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 21, 3333, no issue, probe sent, 1796616573.2015214, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 21, 4444, not a neighbor port, 1796616573.201858, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 20, None, no echo, 1796616573.7022772, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 22, 3333, no issue, probe sent, 1796616573.7030542, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 22, 4444, not a neighbor port, 1796616573.7033672, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 21, None, no echo, 1796616574.20711, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 23, 3333, no issue, probe sent, 1796616574.2078638, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 23, 4444, not a neighbor port, 1796616574.2082403, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 24, 3333, no issue, probe sent, 1796616574.703693, static-failure-03
+routerA, drop, hostOne, hostTwo, probe, 7, 24, 4444, not a neighbor port, 1796616574.7043667, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 22, None, no echo, 1796616574.766077, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 23, None, no echo, 1796616575.2712214, static-failure-03
+hostOne, timeout, hostOne, hostTwo, probe, 8, 24, None, no echo, 1796616575.7068834, static-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 0, 3333, no issue, probe sent, 1796616611.5036972, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 0, 4444, no issue with forward, 1796616611.5043244, dijkstra-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 0, 6666, no issue with forward, 1796616611.5048501, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 0, 2222, no issue with forward, 1796616611.505457, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 0, None, no issue, packet received, 1796616611.5056353, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 0, 6666, no issue, echo sent, 1796616611.5061197, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 0, 4444, no issue with forward, 1796616611.5064695, dijkstra-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 0, 3333, no issue with forward, 1796616611.506922, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 0, 1111, no issue with forward, 1796616611.5073388, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 0, 3333, echo received in 4.168 ms, 1796616611.5074763, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 1, 3333, no issue, probe sent, 1796616612.058816, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 1, 4444, no issue with forward, 1796616612.059785, dijkstra-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 1, 6666, no issue with forward, 1796616612.060252, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 1, 2222, no issue with forward, 1796616612.0607157, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 1, None, no issue, packet received, 1796616612.0608804, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 1, 6666, no issue, echo sent, 1796616612.0612152, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 1, 4444, no issue with forward, 1796616612.061689, dijkstra-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 1, 3333, no issue with forward, 1796616612.062013, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 1, 1111, no issue with forward, 1796616612.062367, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 1, 3333, echo received in 4.775 ms, 1796616612.0626733, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 2, 3333, no issue, probe sent, 1796616612.5564096, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 2, 4444, no issue with forward, 1796616612.5569763, dijkstra-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 2, 6666, no issue with forward, 1796616612.557326, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 2, 2222, no issue with forward, 1796616612.5576973, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 2, None, no issue, packet received, 1796616612.5580382, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 2, 6666, no issue, echo sent, 1796616612.5587463, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 2, 4444, no issue with forward, 1796616612.5591145, dijkstra-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 2, 3333, no issue with forward, 1796616612.5594974, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 2, 3333, echo received in 3.822 ms, 1796616612.5601184, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 2, 1111, no issue with forward, 1796616612.560101, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 3, 3333, no issue, probe sent, 1796616613.0548058, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 3, 4444, no issue with forward, 1796616613.0552182, dijkstra-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 3, 6666, no issue with forward, 1796616613.0554597, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 3, 2222, no issue with forward, 1796616613.055977, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 3, None, no issue, packet received, 1796616613.0560322, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 3, 6666, no issue, echo sent, 1796616613.0565405, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 3, 4444, no issue with forward, 1796616613.0569444, dijkstra-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 3, 3333, no issue with forward, 1796616613.058032, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 3, 1111, no issue with forward, 1796616613.058096, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 3, 3333, echo received in 3.310 ms, 1796616613.0581183, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 4, 4444, no issue with forward, 1796616613.5529697, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 4, 3333, no issue, probe sent, 1796616613.552724, dijkstra-failure-01
+routerB, forward, hostOne, hostTwo, probe, 6, 4, 6666, no issue with forward, 1796616613.5538833, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 4, 2222, no issue with forward, 1796616613.553972, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 4, None, no issue, packet received, 1796616613.5542908, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 4, 6666, no issue, echo sent, 1796616613.5549245, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 4, 4444, no issue with forward, 1796616613.555365, dijkstra-failure-01
+routerB, forward, hostTwo, hostOne, echo, 6, 4, 3333, no issue with forward, 1796616613.555878, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 4, 1111, no issue with forward, 1796616613.5562663, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 4, 3333, echo received in 4.653 ms, 1796616613.5565698, dijkstra-failure-01
+routerC, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796616613.6743772, dijkstra-failure-01
+routerD, route_update, , , , , , None, topology changed; new table: {'hostOne': 5555, 'hostTwo': 2222}, 1796616613.7698874, dijkstra-failure-01
+routerA, route_update, , , , , , None, topology changed; new table: {'hostOne': 1111, 'hostTwo': 5555}, 1796616613.7702453, dijkstra-failure-01
+routerB, route_update, , , , , , None, topology changed; new table: {'hostOne': 6666, 'hostTwo': 6666}, 1796616613.7703214, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 5, 3333, no issue, probe sent, 1796616614.0455828, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 5, 5555, no issue with forward, 1796616614.0461035, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 5, 2222, no issue with forward, 1796616614.0469208, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 5, None, no issue, packet received, 1796616614.0476592, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 5, 6666, no issue with forward, 1796616614.047806, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 5, 6666, no issue, echo sent, 1796616614.0483446, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 5, 5555, no issue with forward, 1796616614.0487483, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 5, 3333, no issue with forward, 1796616614.0493412, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 5, 1111, no issue with forward, 1796616614.0499218, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 5, 3333, echo received in 4.581 ms, 1796616614.049982, dijkstra-failure-01
+hostOne, recovery, hostTwo, hostOne, echo, 5, 5, None, alternate path recovery in 0.486326 seconds, 1796616614.0616078, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 6, 3333, no issue, probe sent, 1796616614.547391, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 6, 5555, no issue with forward, 1796616614.5478618, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 6, 6666, no issue with forward, 1796616614.5486324, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 6, None, no issue, packet received, 1796616614.5505123, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 6, 2222, no issue with forward, 1796616614.5505753, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 6, 6666, no issue, echo sent, 1796616614.551161, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 6, 5555, no issue with forward, 1796616614.5515654, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 6, 3333, no issue with forward, 1796616614.5527916, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 6, 3333, echo received in 5.627 ms, 1796616614.553657, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 6, 1111, no issue with forward, 1796616614.5539505, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 7, 3333, no issue, probe sent, 1796616615.0384054, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 7, 5555, no issue with forward, 1796616615.03891, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 7, 6666, no issue with forward, 1796616615.0393908, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 7, 2222, no issue with forward, 1796616615.0403318, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 7, None, no issue, packet received, 1796616615.0403993, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 7, 6666, no issue, echo sent, 1796616615.0408716, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 7, 5555, no issue with forward, 1796616615.0411925, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 7, 3333, no issue with forward, 1796616615.0414515, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 7, 3333, echo received in 3.793 ms, 1796616615.042159, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 7, 1111, no issue with forward, 1796616615.0420926, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 8, 3333, no issue, probe sent, 1796616615.5345774, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 8, 5555, no issue with forward, 1796616615.5350478, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 8, 6666, no issue with forward, 1796616615.535281, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 8, 2222, no issue with forward, 1796616615.5357587, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 8, None, no issue, packet received, 1796616615.5359144, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 8, 6666, no issue, echo sent, 1796616615.5368412, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 8, 5555, no issue with forward, 1796616615.5371258, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 8, 3333, no issue with forward, 1796616615.5375633, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 8, 1111, no issue with forward, 1796616615.5379195, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 8, 3333, echo received in 3.610 ms, 1796616615.5383627, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 9, 3333, no issue, probe sent, 1796616616.0327806, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 9, 5555, no issue with forward, 1796616616.0332274, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 9, 6666, no issue with forward, 1796616616.0334578, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 9, 2222, no issue with forward, 1796616616.0340362, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 9, None, no issue, packet received, 1796616616.0340633, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 9, 6666, no issue, echo sent, 1796616616.0345893, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 9, 5555, no issue with forward, 1796616616.0349548, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 9, 3333, no issue with forward, 1796616616.0352774, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 9, 1111, no issue with forward, 1796616616.0357642, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 9, 3333, echo received in 3.053 ms, 1796616616.0369973, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 10, 3333, no issue, probe sent, 1796616616.5305192, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 10, 5555, no issue with forward, 1796616616.5310125, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 10, 6666, no issue with forward, 1796616616.5313842, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 10, 2222, no issue with forward, 1796616616.5319266, dijkstra-failure-01
+01
+hostTwo, send, hostTwo, hostOne, echo, 8, 10, 6666, no issue, echo sent, 1796616616.5325816, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 10, 5555, no issue with forward, 1796616616.5329735, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 10, 3333, no issue with forward, 1796616616.5334022, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 10, 1111, no issue with forward, 1796616616.5338469, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 10, 3333, echo received in 3.396 ms, 1796616616.5338905, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 11, 3333, no issue, probe sent, 1796616617.0317578, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 11, 5555, no issue with forward, 1796616617.0321615, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 11, 6666, no issue with forward, 1796616617.0326486, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 11, 2222, no issue with forward, 1796616617.0331357, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 11, None, no issue, packet received, 1796616617.0331676, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 11, 6666, no issue, echo sent, 1796616617.0336845, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 11, 5555, no issue with forward, 1796616617.0340962, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 11, 3333, no issue with forward, 1796616617.0345132, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 11, 1111, no issue with forward, 1796616617.0349452, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 11, 3333, echo received in 3.375 ms, 1796616617.0349672, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 12, 3333, no issue, probe sent, 1796616617.532766, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 12, 6666, no issue with forward, 1796616617.533463, dijkstra-failure-01
+
+routerD, forward, hostOne, hostTwo, probe, 5, 12, 2222, no issue with forward, 1796616617.5339513, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 12, None, no issue, packet received, 1796616617.5339704, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 12, 6666, no issue, echo sent, 1796616617.5344763, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 12, 5555, no issue with forward, 1796616617.5348217, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 12, 3333, no issue with forward, 1796616617.535208, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 12, 1111, no issue with forward, 1796616617.5355947, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 12, 3333, echo received in 3.057 ms, 1796616617.5358222, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 13, 3333, no issue, probe sent, 1796616618.0295348, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 13, 5555, no issue with forward, 1796616618.0300252, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 13, 6666, no issue with forward, 1796616618.0305855, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 13, 2222, no issue with forward, 1796616618.031553, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 13, None, no issue, packet received, 1796616618.031643, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 13, 6666, no issue, echo sent, 1796616618.0321977, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 13, 5555, no issue with forward, 1796616618.0325232, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 13, 3333, no issue with forward, 1796616618.032953, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 13, 1111, no issue with forward, 1796616618.0334382, dijkstra-failure-01
+1
+hostOne, send, hostOne, hostTwo, probe, 8, 14, 3333, no issue, probe sent, 1796616618.5288866, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 14, 6666, no issue with forward, 1796616618.5289602, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 14, 5555, no issue with forward, 1796616618.5291085, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 14, None, no issue, packet received, 1796616618.529631, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 14, 6666, no issue, echo sent, 1796616618.5302753, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 14, 5555, no issue with forward, 1796616618.5306342, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 14, 3333, no issue with forward, 1796616618.531155, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 14, 1111, no issue with forward, 1796616618.5313783, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 14, 3333, echo received in 4.075 ms, 1796616618.5315413, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 15, 3333, no issue, probe sent, 1796616619.016593, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 15, 5555, no issue with forward, 1796616619.0170164, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 15, 6666, no issue with forward, 1796616619.0174148, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 15, None, no issue, packet received, 1796616619.0178082, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 15, 2222, no issue with forward, 1796616619.017836, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 15, 6666, no issue, echo sent, 1796616619.0182576, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 15, 5555, no issue with forward, 1796616619.0185676, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 15, 3333, no issue with forward, 1796616619.0189118, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 15, 1111, no issue with forward, 1796616619.019239, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 15, 3333, echo received in 2.947 ms, 1796616619.02023, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 16, 3333, no issue, probe sent, 1796616619.514343, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 16, 5555, no issue with forward, 1796616619.5147624, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 16, 6666, no issue with forward, 1796616619.5151792, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 16, 2222, no issue with forward, 1796616619.5158086, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 16, None, no issue, packet received, 1796616619.515833, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 16, 6666, no issue, echo sent, 1796616619.51635, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 16, 5555, no issue with forward, 1796616619.5166807, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 16, 3333, no issue with forward, 1796616619.5170138, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 16, 1111, no issue with forward, 1796616619.517425, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 16, 3333, echo received in 3.178 ms, 1796616619.5175693, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 17, 3333, no issue, probe sent, 1796616620.0063813, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 17, 5555, no issue with forward, 1796616620.0070086, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 17, 6666, no issue with forward, 1796616620.007415, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 17, None, no issue, packet received, 1796616620.0078654, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 17, 2222, no issue with forward, 1796616620.007871, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 17, 6666, no issue, echo sent, 1796616620.00846, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 17, 5555, no issue with forward, 1796616620.0086296, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 17, 3333, no issue with forward, 1796616620.008949, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 17, 1111, no issue with forward, 1796616620.0093126, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 17, 3333, echo received in 3.572 ms, 1796616620.009549, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 18, 3333, no issue, probe sent, 1796616620.563188, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 18, 5555, no issue with forward, 1796616620.5635726, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 18, 6666, no issue with forward, 1796616620.5638607, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 18, 2222, no issue with forward, 1796616620.564196, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 18, None, no issue, packet received, 1796616620.5643208, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 18, 6666, no issue, echo sent, 1796616620.5646899, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 18, 5555, no issue with forward, 1796616620.5650077, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 18, 3333, no issue with forward, 1796616620.5653353, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 18, 1111, no issue with forward, 1796616620.5657587, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 18, 3333, echo received in 2.697 ms, 1796616620.5658128, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 19, 3333, no issue, probe sent, 1796616621.0573752, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 19, 5555, no issue with forward, 1796616621.0580754, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 19, 6666, no issue with forward, 1796616621.05863, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 19, 2222, no issue with forward, 1796616621.0589478, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 19, None, no issue, packet received, 1796616621.0591137, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 19, 6666, no issue, echo sent, 1796616621.059572, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 19, 5555, no issue with forward, 1796616621.0597453, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 19, 3333, no issue with forward, 1796616621.0605366, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 19, 1111, no issue with forward, 1796616621.0609415, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 19, 3333, echo received in 3.821 ms, 1796616621.061102, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 20, 3333, no issue, probe sent, 1796616621.5487175, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 20, 5555, no issue with forward, 1796616621.5494177, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 20, 6666, no issue with forward, 1796616621.5499048, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 20, 2222, no issue with forward, 1796616621.5506098, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 20, None, no issue, packet received, 1796616621.550787, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 20, 6666, no issue, echo sent, 1796616621.5512714, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 20, 5555, no issue with forward, 1796616621.5516503, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 20, 3333, no issue with forward, 1796616621.5520146, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 20, 3333, echo received in 4.143 ms, 1796616621.5525386, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 20, 1111, no issue with forward, 1796616621.552591, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 21, 3333, no issue, probe sent, 1796616622.0413587, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 21, 5555, no issue with forward, 1796616622.0417159, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 21, 6666, no issue with forward, 1796616622.0421448, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 21, 2222, no issue with forward, 1796616622.0425687, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 21, None, no issue, packet received, 1796616622.0426044, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 21, 6666, no issue, echo sent, 1796616622.0430532, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 21, 5555, no issue with forward, 1796616622.0433595, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 21, 3333, no issue with forward, 1796616622.0437758, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 21, 1111, no issue with forward, 1796616622.0443974, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 21, 3333, echo received in 2.923 ms, 1796616622.0445855, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 22, 3333, no issue, probe sent, 1796616622.5304327, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 22, 5555, no issue with forward, 1796616622.5308926, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 22, 6666, no issue with forward, 1796616622.5311816, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 22, None, no issue, packet received, 1796616622.5316317, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 22, 6666, no issue, echo sent, 1796616622.5320995, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 22, 5555, no issue with forward, 1796616622.5323844, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 22, 3333, no issue with forward, 1796616622.532758, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 22, 1111, no issue with forward, 1796616622.5330472, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 22, 3333, echo received in 2.832 ms, 1796616622.533189, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 23, 3333, no issue, probe sent, 1796616623.0267262, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 23, 5555, no issue with forward, 1796616623.0270154, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 23, 6666, no issue with forward, 1796616623.027413, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 23, None, no issue, packet received, 1796616623.0278137, dijkstra-failure-01
+routerD, forward, hostOne, hostTwo, probe, 5, 23, 2222, no issue with forward, 1796616623.027815, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 23, 6666, no issue, echo sent, 1796616623.0283625, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 23, 5555, no issue with forward, 1796616623.028615, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 23, 3333, no issue with forward, 1796616623.0289028, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 23, 1111, no issue with forward, 1796616623.0291584, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 23, 3333, echo received in 2.756 ms, 1796616623.0296047, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 24, 3333, no issue, probe sent, 1796616623.5168164, dijkstra-failure-01
+routerA, forward, hostOne, hostTwo, probe, 7, 24, 5555, no issue with forward, 1796616623.5171075, dijkstra-failure-01
+routerC, forward, hostOne, hostTwo, probe, 6, 24, 6666, no issue with forward, 1796616623.51746, dijkstra-failure-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 24, None, no issue, packet received, 1796616623.5185497, dijkstra-failure-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 24, 6666, no issue, echo sent, 1796616623.5191565, dijkstra-failure-01
+routerD, forward, hostTwo, hostOne, echo, 7, 24, 5555, no issue with forward, 1796616623.5196862, dijkstra-failure-01
+routerC, forward, hostTwo, hostOne, echo, 6, 24, 3333, no issue with forward, 1796616623.5201578, dijkstra-failure-01
+routerA, forward, hostTwo, hostOne, echo, 5, 24, 1111, no issue with forward, 1796616623.520778, dijkstra-failure-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 24, 3333, echo received in 4.277 ms, 1796616623.5209777, dijkstra-failure-01
+hostOne, send, hostOne, hostTwo, probe, 8, 0, 3333, no issue, probe sent, 1796616690.6597433, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 0, 4444, no issue with forward, 1796616690.6603646, dijkstra-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 0, 6666, no issue with forward, 1796616690.6611602, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 0, None, no issue, packet received, 1796616690.6617563, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 0, 6666, no issue, echo sent, 1796616690.662421, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 0, 4444, no issue with forward, 1796616690.6628406, dijkstra-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 0, 3333, no issue with forward, 1796616690.6631675, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 0, 1111, no issue with forward, 1796616690.663588, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 0, 3333, echo received in 4.160 ms, 1796616690.663701, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 1, 3333, no issue, probe sent, 1796616691.210184, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 1, 4444, no issue with forward, 1796616691.2107904, dijkstra-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 1, 6666, no issue with forward, 1796616691.2113056, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 1, 2222, no issue with forward, 1796616691.2117777, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 1, None, no issue, packet received, 1796616691.2119389, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 1, 6666, no issue, echo sent, 1796616691.2123902, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 1, 4444, no issue with forward, 1796616691.213113, dijkstra-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 1, 3333, no issue with forward, 1796616691.213385, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 1, 1111, no issue with forward, 1796616691.2140403, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 1, 3333, echo received in 4.279 ms, 1796616691.2142096, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 2, 3333, no issue, probe sent, 1796616691.700182, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 2, 4444, no issue with forward, 1796616691.700656, dijkstra-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 2, 6666, no issue with forward, 1796616691.701041, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 2, 2222, no issue with forward, 1796616691.7014022, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 2, None, no issue, packet received, 1796616691.701518, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 2, 6666, no issue, echo sent, 1796616691.701992, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 2, 4444, no issue with forward, 1796616691.7023501, dijkstra-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 2, 3333, no issue with forward, 1796616691.702752, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 2, 1111, no issue with forward, 1796616691.7032046, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 2, 3333, echo received in 3.591 ms, 1796616691.7036731, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 3, 3333, no issue, probe sent, 1796616692.195027, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 3, 4444, no issue with forward, 1796616692.1953561, dijkstra-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 3, 6666, no issue with forward, 1796616692.1957262, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 3, 2222, no issue with forward, 1796616692.1961045, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 3, None, no issue, packet received, 1796616692.1962717, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 3, 6666, no issue, echo sent, 1796616692.196682, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 3, 4444, no issue with forward, 1796616692.1971173, dijkstra-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 3, 3333, no issue with forward, 1796616692.1975205, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 3, 3333, echo received in 3.000 ms, 1796616692.1979206, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 3, 1111, no issue with forward, 1796616692.198102, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 4, 3333, no issue, probe sent, 1796616692.6900177, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 4, 4444, no issue with forward, 1796616692.690447, dijkstra-failure-02
+routerB, forward, hostOne, hostTwo, probe, 6, 4, 6666, no issue with forward, 1796616692.6908417, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 4, 2222, no issue with forward, 1796616692.6914768, dijkstra-failure-02
+02
+hostTwo, send, hostTwo, hostOne, echo, 8, 4, 6666, no issue, echo sent, 1796616692.6919968, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 4, 4444, no issue with forward, 1796616692.6925795, dijkstra-failure-02
+routerB, forward, hostTwo, hostOne, echo, 6, 4, 3333, no issue with forward, 1796616692.692989, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 4, 1111, no issue with forward, 1796616692.6934226, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 4, 3333, echo received in 3.591 ms, 1796616692.6934397, dijkstra-failure-02
+routerC, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796616692.8165832, dijkstra-failure-02
+routerB, route_update, , , , , , None, topology changed; new table: {'hostOne': 6666, 'hostTwo': 6666}, 1796616692.8946207, dijkstra-failure-02
+routerA, route_update, , , , , , None, topology changed; new table: {'hostOne': 1111, 'hostTwo': 5555}, 1796616692.8949552, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 5, 3333, no issue, probe sent, 1796616693.1853878, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 5, 5555, no issue with forward, 1796616693.185964, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 5, 6666, no issue with forward, 1796616693.1865096, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 5, None, no issue, packet received, 1796616693.1872053, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 5, 6666, no issue, echo sent, 1796616693.187717, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 5, 5555, no issue with forward, 1796616693.1882555, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 5, 3333, no issue with forward, 1796616693.1886244, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 5, 1111, no issue with forward, 1796616693.1890583, dijkstra-failure-02
+02
+hostOne, recovery, hostTwo, hostOne, echo, 5, 5, None, alternate path recovery in 0.487449 seconds, 1796616693.1996193, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 6, 3333, no issue, probe sent, 1796616693.6942692, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 6, 5555, no issue with forward, 1796616693.6947346, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 6, 6666, no issue with forward, 1796616693.69515, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 6, 2222, no issue with forward, 1796616693.6955557, dijkstra-failure-02
+02
+hostTwo, send, hostTwo, hostOne, echo, 8, 6, 6666, no issue, echo sent, 1796616693.6960554, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 6, 5555, no issue with forward, 1796616693.6965814, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 6, 3333, no issue with forward, 1796616693.696895, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 6, 1111, no issue with forward, 1796616693.6972718, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 6, 3333, echo received in 3.174 ms, 1796616693.697383, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 7, 3333, no issue, probe sent, 1796616694.1878858, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 7, None, no issue, packet received, 1796616694.1902413, dijkstra-failure-routerD, forward, hostOne, hostTwo, probe, 5, 7, 2222, no issue with forward, 1796616694.1902847, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 7, 6666, no issue, echo sent, 1796616694.1909294, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 7, 5555, no issue with forward, 1796616694.1913974, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 7, 3333, no issue with forward, 1796616694.191922, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 7, 1111, no issue with forward, 1796616694.1923394, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 7, 3333, echo received in 5.396 ms, 1796616694.192407, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 8, 3333, no issue, probe sent, 1796616694.6752553, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 8, 5555, no issue with forward, 1796616694.675848, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 8, 6666, no issue with forward, 1796616694.6763241, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 8, 2222, no issue with forward, 1796616694.6767557, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 8, None, no issue, packet received, 1796616694.6767642, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 8, 6666, no issue, echo sent, 1796616694.6773455, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 8, 5555, no issue with forward, 1796616694.6777089, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 8, 3333, no issue with forward, 1796616694.6780736, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 8, 3333, echo received in 3.622 ms, 1796616694.6787775, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 9, 3333, no issue, probe sent, 1796616695.1651764, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 9, 5555, no issue with forward, 1796616695.1655226, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 9, 6666, no issue with forward, 1796616695.1659417, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 9, 2222, no issue with forward, 1796616695.1663792, dijkstra-failure-02
+02
+hostTwo, send, hostTwo, hostOne, echo, 8, 9, 6666, no issue, echo sent, 1796616695.1668856, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 9, 5555, no issue with forward, 1796616695.1670763, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 9, 3333, no issue with forward, 1796616695.1675103, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 9, 1111, no issue with forward, 1796616695.1681387, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 9, 3333, echo received in 3.000 ms, 1796616695.1681795, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 10, 3333, no issue, probe sent, 1796616695.6638172, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 10, 5555, no issue with forward, 1796616695.664515, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 10, 6666, no issue with forward, 1796616695.6650293, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 10, None, no issue, packet received, 1796616695.6657453, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 10, 6666, no issue, echo sent, 1796616695.6664033, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 10, 5555, no issue with forward, 1796616695.6667423, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 10, 3333, no issue with forward, 1796616695.6670516, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 10, 3333, echo received in 4.632 ms, 1796616695.6677625, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 11, 3333, no issue, probe sent, 1796616696.1642952, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 11, 5555, no issue with forward, 1796616696.1647346, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 11, 6666, no issue with forward, 1796616696.1650696, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 11, None, no issue, packet received, 1796616696.1655107, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 11, 2222, no issue with forward, 1796616696.1655283, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 11, 6666, no issue, echo sent, 1796616696.1660633, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 11, 5555, no issue with forward, 1796616696.166356, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 11, 3333, no issue with forward, 1796616696.1667008, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 11, 1111, no issue with forward, 1796616696.1671562, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 11, 3333, echo received in 3.127 ms, 1796616696.1671722, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 12, 3333, no issue, probe sent, 1796616696.6633463, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 12, 5555, no issue with forward, 1796616696.663743, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 12, 6666, no issue with forward, 1796616696.664379, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 12, 2222, no issue with forward, 1796616696.664903, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 12, None, no issue, packet received, 1796616696.665283, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 12, 6666, no issue, echo sent, 1796616696.6666183, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 12, 5555, no issue with forward, 1796616696.6669812, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 12, 3333, no issue with forward, 1796616696.6673892, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 12, 1111, no issue with forward, 1796616696.6677816, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 12, 3333, echo received in 4.571 ms, 1796616696.6679907, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 13, 3333, no issue, probe sent, 1796616697.218033, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 13, 5555, no issue with forward, 1796616697.2186046, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 13, 6666, no issue with forward, 1796616697.2189536, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 13, None, no issue, packet received, 1796616697.2195008, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 13, 2222, no issue with forward, 1796616697.219488, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 13, 6666, no issue, echo sent, 1796616697.2199943, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 13, 5555, no issue with forward, 1796616697.220392, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 13, 3333, no issue with forward, 1796616697.2206988, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 13, 1111, no issue with forward, 1796616697.221162, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 13, 3333, echo received in 3.194 ms, 1796616697.2211733, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 14, 3333, no issue, probe sent, 1796616697.7183232, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 14, 5555, no issue with forward, 1796616697.7187786, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 14, 6666, no issue with forward, 1796616697.719641, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 14, 2222, no issue with forward, 1796616697.7201443, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 14, None, no issue, packet received, 1796616697.7204235, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 14, 6666, no issue, echo sent, 1796616697.7210355, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 14, 5555, no issue with forward, 1796616697.7213998, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 14, 3333, no issue with forward, 1796616697.7217953, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 14, 1111, no issue with forward, 1796616697.7222965, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 14, 3333, echo received in 4.238 ms, 1796616697.7224598, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 15, 3333, no issue, probe sent, 1796616698.21328, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 15, 5555, no issue with forward, 1796616698.2142675, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 15, 6666, no issue with forward, 1796616698.214811, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 15, 2222, no issue with forward, 1796616698.2152963, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 15, None, no issue, packet received, 1796616698.21531, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 15, 6666, no issue, echo sent, 1796616698.2160265, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 15, 5555, no issue with forward, 1796616698.2161827, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 15, 3333, no issue with forward, 1796616698.2166617, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 15, 1111, no issue with forward, 1796616698.217102, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 15, 3333, echo received in 4.137 ms, 1796616698.2171633, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 16, 3333, no issue, probe sent, 1796616698.7035255, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 16, 5555, no issue with forward, 1796616698.7040064, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 16, 6666, no issue with forward, 1796616698.7042458, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 16, 2222, no issue with forward, 1796616698.7045913, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 16, None, no issue, packet received, 1796616698.7047164, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 16, 6666, no issue, echo sent, 1796616698.705098, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 16, 5555, no issue with forward, 1796616698.705406, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 16, 3333, no issue with forward, 1796616698.7057307, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 16, 1111, no issue with forward, 1796616698.7061875, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 16, 3333, echo received in 2.952 ms, 1796616698.7062242, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 17, 3333, no issue, probe sent, 1796616699.1940584, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 17, 5555, no issue with forward, 1796616699.194529, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 17, 6666, no issue with forward, 1796616699.1948905, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 17, 2222, no issue with forward, 1796616699.195303, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 17, None, no issue, packet received, 1796616699.1953409, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 17, 6666, no issue, echo sent, 1796616699.195819, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 17, 5555, no issue with forward, 1796616699.196148, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 17, 3333, no issue with forward, 1796616699.196513, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 17, 1111, no issue with forward, 1796616699.1969357, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 17, 3333, echo received in 2.932 ms, 1796616699.1969726, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 18, 3333, no issue, probe sent, 1796616699.690073, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 18, 5555, no issue with forward, 1796616699.6905222, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 18, 6666, no issue with forward, 1796616699.691022, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 18, 2222, no issue with forward, 1796616699.6915717, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 18, None, no issue, packet received, 1796616699.691587, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 18, 6666, no issue, echo sent, 1796616699.6921055, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 18, 5555, no issue with forward, 1796616699.6924613, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 18, 3333, no issue with forward, 1796616699.6927323, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 18, 3333, echo received in 3.384 ms, 1796616699.6932216, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 19, 3333, no issue, probe sent, 1796616700.1852207, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 19, 5555, no issue with forward, 1796616700.185734, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 19, 6666, no issue with forward, 1796616700.1862838, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 19, 2222, no issue with forward, 1796616700.1866593, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 19, None, no issue, packet received, 1796616700.1869988, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 19, 6666, no issue, echo sent, 1796616700.1874657, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 19, 5555, no issue with forward, 1796616700.1877856, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 19, 3333, no issue with forward, 1796616700.188099, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 19, 3333, echo received in 3.498 ms, 1796616700.1885967, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 20, 3333, no issue, probe sent, 1796616700.6789894, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 20, 5555, no issue with forward, 1796616700.679477, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 20, 6666, no issue with forward, 1796616700.6798851, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 20, 2222, no issue with forward, 1796616700.6804419, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 20, None, no issue, packet received, 1796616700.6806061, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 20, 6666, no issue, echo sent, 1796616700.6810775, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 20, 5555, no issue with forward, 1796616700.6814272, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 20, 3333, no issue with forward, 1796616700.6818268, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 20, 3333, echo received in 3.352 ms, 1796616700.6822393, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 21, 3333, no issue, probe sent, 1796616701.173043, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 21, 5555, no issue with forward, 1796616701.1734464, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 21, 6666, no issue with forward, 1796616701.1742117, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 21, 2222, no issue with forward, 1796616701.174369, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 21, None, no issue, packet received, 1796616701.1744215, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 21, 6666, no issue, echo sent, 1796616701.1750534, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 21, 5555, no issue with forward, 1796616701.1754403, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 21, 3333, no issue with forward, 1796616701.1756964, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 21, 1111, no issue with forward, 1796616701.1760786, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 21, 3333, echo received in 3.162 ms, 1796616701.1761408, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 22, 3333, no issue, probe sent, 1796616701.6671212, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 22, 5555, no issue with forward, 1796616701.6677725, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 22, 6666, no issue with forward, 1796616701.6682277, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 22, 2222, no issue with forward, 1796616701.668622, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 22, None, no issue, packet received, 1796616701.6687565, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 22, 6666, no issue, echo sent, 1796616701.669429, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 22, 5555, no issue with forward, 1796616701.6700191, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 22, 3333, no issue with forward, 1796616701.670522, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 22, 1111, no issue with forward, 1796616701.6711018, dijkstra-failure-02
+02
+hostOne, send, hostOne, hostTwo, probe, 8, 23, 3333, no issue, probe sent, 1796616702.2204552, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 23, 5555, no issue with forward, 1796616702.2209096, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 23, 6666, no issue with forward, 1796616702.2211351, dijkstra-failure-02
+routerD, forward, hostOne, hostTwo, probe, 5, 23, 2222, no issue with forward, 1796616702.221563, dijkstra-failure-02
+-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 23, 6666, no issue, echo sent, 1796616702.2220933, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 23, 5555, no issue with forward, 1796616702.2223496, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 23, 3333, no issue with forward, 1796616702.2227316, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 23, 1111, no issue with forward, 1796616702.222934, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 23, 3333, echo received in 2.875 ms, 1796616702.2230668, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 24, 3333, no issue, probe sent, 1796616702.7197375, dijkstra-failure-02
+routerA, forward, hostOne, hostTwo, probe, 7, 24, 5555, no issue with forward, 1796616702.7199435, dijkstra-failure-02
+routerC, forward, hostOne, hostTwo, probe, 6, 24, 6666, no issue with forward, 1796616702.7203057, dijkstra-failure-02
+hostTwo, receive, hostOne, hostTwo, probe, 5, 24, None, no issue, packet received, 1796616702.7207305, dijkstra-failure-02
+hostTwo, send, hostTwo, hostOne, echo, 8, 24, 6666, no issue, echo sent, 1796616702.7211866, dijkstra-failure-02
+routerD, forward, hostTwo, hostOne, echo, 7, 24, 5555, no issue with forward, 1796616702.7215881, dijkstra-failure-02
+routerC, forward, hostTwo, hostOne, echo, 6, 24, 3333, no issue with forward, 1796616702.7219625, dijkstra-failure-02
+routerA, forward, hostTwo, hostOne, echo, 5, 24, 1111, no issue with forward, 1796616702.7225385, dijkstra-failure-02
+hostOne, receive, hostTwo, hostOne, echo, 5, 24, 3333, echo received in 3.367 ms, 1796616702.7225804, dijkstra-failure-02
+hostOne, send, hostOne, hostTwo, probe, 8, 0, 3333, no issue, probe sent, 1796616710.6174083, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 0, 4444, no issue with forward, 1796616710.6179924, dijkstra-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 0, 6666, no issue with forward, 1796616710.6184778, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 0, 2222, no issue with forward, 1796616710.6199336, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 0, None, no issue, packet received, 1796616710.6202028, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 0, 6666, no issue, echo sent, 1796616710.620747, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 0, 4444, no issue with forward, 1796616710.621202, dijkstra-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 0, 3333, no issue with forward, 1796616710.6215868, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 0, 3333, echo received in 4.840 ms, 1796616710.6221232, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 1, 3333, no issue, probe sent, 1796616711.1800272, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 1, 4444, no issue with forward, 1796616711.1804621, dijkstra-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 1, 6666, no issue with forward, 1796616711.1807961, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 1, 2222, no issue with forward, 1796616711.1813486, dijkstra-failure-03
+3
+hostTwo, send, hostTwo, hostOne, echo, 8, 1, 6666, no issue, echo sent, 1796616711.181885, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 1, 4444, no issue with forward, 1796616711.1823027, dijkstra-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 1, 3333, no issue with forward, 1796616711.1826289, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 1, 1111, no issue with forward, 1796616711.1829276, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 1, 3333, echo received in 3.218 ms, 1796616711.1831365, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 2, 3333, no issue, probe sent, 1796616711.6791008, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 2, 4444, no issue with forward, 1796616711.679449, dijkstra-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 2, 6666, no issue with forward, 1796616711.6797812, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 2, 2222, no issue with forward, 1796616711.6802368, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 2, None, no issue, packet received, 1796616711.68035, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 2, 6666, no issue, echo sent, 1796616711.6808333, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 2, 4444, no issue with forward, 1796616711.6812372, dijkstra-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 2, 3333, no issue with forward, 1796616711.6816685, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 2, 3333, echo received in 3.324 ms, 1796616711.682241, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 3, 3333, no issue, probe sent, 1796616712.176147, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 3, 4444, no issue with forward, 1796616712.1765637, dijkstra-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 3, 6666, no issue with forward, 1796616712.1769483, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 3, None, no issue, packet received, 1796616712.177437, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 3, 6666, no issue, echo sent, 1796616712.178023, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 3, 4444, no issue with forward, 1796616712.1783566, dijkstra-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 3, 3333, no issue with forward, 1796616712.1786547, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 3, 1111, no issue with forward, 1796616712.1791062, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 3, 3333, echo received in 3.188 ms, 1796616712.1792865, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 4, 3333, no issue, probe sent, 1796616712.6778102, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 4, 4444, no issue with forward, 1796616712.6782844, dijkstra-failure-03
+routerB, forward, hostOne, hostTwo, probe, 6, 4, 6666, no issue with forward, 1796616712.6786668, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 4, 2222, no issue with forward, 1796616712.679132, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 4, None, no issue, packet received, 1796616712.679192, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 4, 6666, no issue, echo sent, 1796616712.679658, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 4, 4444, no issue with forward, 1796616712.6800158, dijkstra-failure-03
+routerB, forward, hostTwo, hostOne, echo, 6, 4, 3333, no issue with forward, 1796616712.6805358, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 4, 1111, no issue with forward, 1796616712.6810849, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 4, 3333, echo received in 3.400 ms, 1796616712.68113, dijkstra-failure-03
+routerC, route_update, , , , , , None, topology changed; new table: {'hostOne': 3333, 'hostTwo': 6666}, 1796616712.7417192, dijkstra-failure-03
+routerA, route_update, , , , , , None, topology changed; new table: {'hostOne': 1111, 'hostTwo': 5555}, 1796616712.8948886, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 5, 3333, no issue, probe sent, 1796616713.1740568, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 5, 5555, no issue with forward, 1796616713.1747558, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 5, 6666, no issue with forward, 1796616713.1754863, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 5, 2222, no issue with forward, 1796616713.1759598, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 5, None, no issue, packet received, 1796616713.1759775, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 5, 6666, no issue, echo sent, 1796616713.176637, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 5, 5555, no issue with forward, 1796616713.1770883, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 5, 3333, no issue with forward, 1796616713.1776557, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 5, 1111, no issue with forward, 1796616713.178111, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 5, 3333, echo received in 4.215 ms, 1796616713.178163, dijkstra-failure-03
+hostOne, recovery, hostTwo, hostOne, echo, 5, 5, None, alternate path recovery in 0.489828 seconds, 1796616713.1886404, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 6, 3333, no issue, probe sent, 1796616713.6239119, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 6, 5555, no issue with forward, 1796616713.624349, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 6, 6666, no issue with forward, 1796616713.624675, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 6, None, no issue, packet received, 1796616713.6252048, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 6, 6666, no issue, echo sent, 1796616713.6257126, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 6, 5555, no issue with forward, 1796616713.6261046, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 6, 3333, no issue with forward, 1796616713.626488, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 6, 1111, no issue with forward, 1796616713.626668, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 6, 3333, echo received in 3.015 ms, 1796616713.6268072, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 7, 3333, no issue, probe sent, 1796616714.1191726, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 7, 5555, no issue with forward, 1796616714.1197038, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 7, 6666, no issue with forward, 1796616714.1199903, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 7, 2222, no issue with forward, 1796616714.1205812, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 7, None, no issue, packet received, 1796616714.120613, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 7, 6666, no issue, echo sent, 1796616714.1212149, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 7, 5555, no issue with forward, 1796616714.1216218, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 7, 3333, no issue with forward, 1796616714.122343, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 7, 1111, no issue with forward, 1796616714.1228173, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 7, 3333, echo received in 3.858 ms, 1796616714.1229591, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 8, 3333, no issue, probe sent, 1796616714.6172352, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 8, 5555, no issue with forward, 1796616714.617746, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 8, 6666, no issue with forward, 1796616714.6181536, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 8, 2222, no issue with forward, 1796616714.618635, dijkstra-failure-03
+-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 8, 6666, no issue, echo sent, 1796616714.6191764, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 8, 5555, no issue with forward, 1796616714.6195512, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 8, 3333, no issue with forward, 1796616714.6202397, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 8, 3333, echo received in 3.500 ms, 1796616714.6206667, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 8, 1111, no issue with forward, 1796616714.6207075, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 9, 3333, no issue, probe sent, 1796616715.1749148, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 9, 5555, no issue with forward, 1796616715.1753788, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 9, 6666, no issue with forward, 1796616715.1756334, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 9, 2222, no issue with forward, 1796616715.176138, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 9, None, no issue, packet received, 1796616715.1762047, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 9, 6666, no issue, echo sent, 1796616715.1767216, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 9, 5555, no issue with forward, 1796616715.1771126, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 9, 3333, no issue with forward, 1796616715.1774032, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 9, 1111, no issue with forward, 1796616715.1778255, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 9, 3333, echo received in 3.121 ms, 1796616715.1781447, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 10, 3333, no issue, probe sent, 1796616715.67342, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 10, 5555, no issue with forward, 1796616715.674098, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 10, None, no issue, packet received, 1796616715.6743283, dijkstra-failurerouterD, forward, hostOne, hostTwo, probe, 5, 10, 2222, no issue with forward, 1796616715.6743944, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 10, 6666, no issue, echo sent, 1796616715.6748235, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 10, 5555, no issue with forward, 1796616715.6751585, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 10, 3333, no issue with forward, 1796616715.6755698, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 10, 1111, no issue with forward, 1796616715.676206, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 10, 3333, echo received in 3.479 ms, 1796616715.6762967, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 11, 3333, no issue, probe sent, 1796616716.1710627, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 11, 5555, no issue with forward, 1796616716.1714861, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 11, 6666, no issue with forward, 1796616716.1718752, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 11, 2222, no issue with forward, 1796616716.1723664, dijkstra-failure-03
+3
+hostTwo, send, hostTwo, hostOne, echo, 8, 11, 6666, no issue, echo sent, 1796616716.1727593, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 11, 5555, no issue with forward, 1796616716.1731646, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 11, 3333, no issue with forward, 1796616716.1734805, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 11, 1111, no issue with forward, 1796616716.1740131, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 11, 3333, echo received in 3.052 ms, 1796616716.1741552, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 12, 3333, no issue, probe sent, 1796616716.6684933, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 12, 5555, no issue with forward, 1796616716.6691842, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 12, 6666, no issue with forward, 1796616716.6697218, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 12, None, no issue, packet received, 1796616716.669921, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 12, 6666, no issue, echo sent, 1796616716.6704485, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 12, 5555, no issue with forward, 1796616716.6708024, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 12, 3333, no issue with forward, 1796616716.671132, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 12, 1111, no issue with forward, 1796616716.6714406, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 12, 3333, echo received in 3.145 ms, 1796616716.6716166, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 13, 3333, no issue, probe sent, 1796616717.1662118, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 13, 5555, no issue with forward, 1796616717.1666913, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 13, 6666, no issue with forward, 1796616717.167018, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 13, 2222, no issue with forward, 1796616717.1674464, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 13, None, no issue, packet received, 1796616717.16747, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 13, 6666, no issue, echo sent, 1796616717.168126, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 13, 5555, no issue with forward, 1796616717.1684685, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 13, 3333, no issue with forward, 1796616717.168811, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 13, 1111, no issue with forward, 1796616717.1693468, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 13, 3333, echo received in 3.391 ms, 1796616717.1694026, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 14, 3333, no issue, probe sent, 1796616717.6666877, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 14, 5555, no issue with forward, 1796616717.6670396, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 14, 6666, no issue with forward, 1796616717.6673892, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 14, 2222, no issue with forward, 1796616717.6678534, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 14, None, no issue, packet received, 1796616717.6678686, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 14, 6666, no issue, echo sent, 1796616717.6684155, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 14, 5555, no issue with forward, 1796616717.6688051, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 14, 3333, no issue with forward, 1796616717.6693249, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 14, 1111, no issue with forward, 1796616717.6698282, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 14, 3333, echo received in 3.560 ms, 1796616717.67019, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 15, 3333, no issue, probe sent, 1796616718.168108, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 15, 5555, no issue with forward, 1796616718.1685271, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 15, 6666, no issue with forward, 1796616718.1689053, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 15, None, no issue, packet received, 1796616718.1693876, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 15, 6666, no issue, echo sent, 1796616718.170276, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 15, 5555, no issue with forward, 1796616718.1706536, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 15, 3333, no issue with forward, 1796616718.1710923, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 15, 1111, no issue with forward, 1796616718.1715646, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 15, 3333, echo received in 3.556 ms, 1796616718.1716058, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 16, 3333, no issue, probe sent, 1796616718.662383, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 16, 5555, no issue with forward, 1796616718.662795, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 16, 6666, no issue with forward, 1796616718.6631868, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 16, 2222, no issue with forward, 1796616718.6635702, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 16, None, no issue, packet received, 1796616718.6639066, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 16, 6666, no issue, echo sent, 1796616718.6644301, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 16, 5555, no issue with forward, 1796616718.6647828, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 16, 3333, no issue with forward, 1796616718.6650822, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 16, 1111, no issue with forward, 1796616718.6654527, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 16, 3333, echo received in 3.190 ms, 1796616718.6654725, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 17, 3333, no issue, probe sent, 1796616719.1660714, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 17, 5555, no issue with forward, 1796616719.16657, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 17, 6666, no issue with forward, 1796616719.166913, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 17, 2222, no issue with forward, 1796616719.1673217, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 17, None, no issue, packet received, 1796616719.1673946, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 17, 6666, no issue, echo sent, 1796616719.1678612, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 17, 5555, no issue with forward, 1796616719.1683488, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 17, 3333, no issue with forward, 1796616719.1687613, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 17, 1111, no issue with forward, 1796616719.1693363, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 17, 3333, echo received in 3.496 ms, 1796616719.1694646, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 18, 3333, no issue, probe sent, 1796616719.6647654, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 18, 5555, no issue with forward, 1796616719.665189, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 18, 6666, no issue with forward, 1796616719.6655018, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 18, 2222, no issue with forward, 1796616719.6658792, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 18, None, no issue, packet received, 1796616719.666207, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 18, 6666, no issue, echo sent, 1796616719.666626, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 18, 5555, no issue with forward, 1796616719.6669142, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 18, 3333, no issue with forward, 1796616719.6673179, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 18, 1111, no issue with forward, 1796616719.667726, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 18, 3333, echo received in 3.095 ms, 1796616719.6677701, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 19, 3333, no issue, probe sent, 1796616720.1641715, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 19, 5555, no issue with forward, 1796616720.1646073, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 19, 6666, no issue with forward, 1796616720.1648543, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 19, 2222, no issue with forward, 1796616720.1652446, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 19, None, no issue, packet received, 1796616720.1652572, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 19, 6666, no issue, echo sent, 1796616720.1657903, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 19, 5555, no issue with forward, 1796616720.1662245, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 19, 3333, no issue with forward, 1796616720.1665947, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 19, 1111, no issue with forward, 1796616720.166972, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 19, 3333, echo received in 3.104 ms, 1796616720.167174, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 20, 3333, no issue, probe sent, 1796616720.6685054, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 20, 5555, no issue with forward, 1796616720.6689503, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 20, 6666, no issue with forward, 1796616720.6696186, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 20, 2222, no issue with forward, 1796616720.670427, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 20, None, no issue, packet received, 1796616720.6704953, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 20, 6666, no issue, echo sent, 1796616720.6710134, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 20, 5555, no issue with forward, 1796616720.671436, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 20, 3333, no issue with forward, 1796616720.6717875, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 20, 1111, no issue with forward, 1796616720.6722858, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 20, 3333, echo received in 4.096 ms, 1796616720.672304, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 21, 3333, no issue, probe sent, 1796616721.1648455, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 21, 5555, no issue with forward, 1796616721.165283, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 21, 6666, no issue with forward, 1796616721.1656625, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 21, 2222, no issue with forward, 1796616721.166073, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 21, None, no issue, packet received, 1796616721.1661398, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 21, 6666, no issue, echo sent, 1796616721.1665392, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 21, 5555, no issue with forward, 1796616721.16687, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 21, 3333, no issue with forward, 1796616721.1671412, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 21, 1111, no issue with forward, 1796616721.1674993, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 21, 3333, echo received in 2.978 ms, 1796616721.1677747, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 22, 3333, no issue, probe sent, 1796616721.663136, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 22, 5555, no issue with forward, 1796616721.6635277, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 22, 6666, no issue with forward, 1796616721.6638722, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 22, 2222, no issue with forward, 1796616721.664335, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 22, None, no issue, packet received, 1796616721.6643498, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 22, 6666, no issue, echo sent, 1796616721.6648407, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 22, 5555, no issue with forward, 1796616721.665201, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 22, 3333, no issue with forward, 1796616721.66554, dijkstra-failure-03
+routerA, forward, hostTwo, hostOne, echo, 5, 22, 1111, no issue with forward, 1796616721.6658304, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 22, 3333, echo received in 3.212 ms, 1796616721.666163, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 23, 3333, no issue, probe sent, 1796616722.1625175, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 23, 5555, no issue with forward, 1796616722.1629715, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 23, 6666, no issue with forward, 1796616722.1633577, dijkstra-failure-03
+routerD, forward, hostOne, hostTwo, probe, 5, 23, 2222, no issue with forward, 1796616722.1639552, dijkstra-failure-03
+03
+hostTwo, send, hostTwo, hostOne, echo, 8, 23, 6666, no issue, echo sent, 1796616722.1644115, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 23, 5555, no issue with forward, 1796616722.1648066, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 23, 3333, no issue with forward, 1796616722.1651502, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 23, 3333, echo received in 3.135 ms, 1796616722.1656091, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 24, 3333, no issue, probe sent, 1796616722.6610138, dijkstra-failure-03
+routerA, forward, hostOne, hostTwo, probe, 7, 24, 5555, no issue with forward, 1796616722.6613941, dijkstra-failure-03
+routerC, forward, hostOne, hostTwo, probe, 6, 24, 6666, no issue with forward, 1796616722.6617866, dijkstra-failure-03
+hostTwo, receive, hostOne, hostTwo, probe, 5, 24, None, no issue, packet received, 1796616722.6625342, dijkstra-failure-03
+hostTwo, send, hostTwo, hostOne, echo, 8, 24, 6666, no issue, echo sent, 1796616722.6630988, dijkstra-failure-03
+routerD, forward, hostTwo, hostOne, echo, 7, 24, 5555, no issue with forward, 1796616722.6634653, dijkstra-failure-03
+routerC, forward, hostTwo, hostOne, echo, 6, 24, 3333, no issue with forward, 1796616722.6636145, dijkstra-failure-03
+hostOne, receive, hostTwo, hostOne, echo, 5, 24, 3333, echo received in 3.495 ms, 1796616722.6642222, dijkstra-failure-03
+hostOne, send, hostOne, hostTwo, probe, 8, 0, 3333, no issue, probe sent, 1796616734.4917088, dijkstra-no-path-01
+routerA, forward, hostOne, hostTwo, probe, 7, 0, 4444, no issue with forward, 1796616734.4925628, dijkstra-no-path-01
+routerB, forward, hostOne, hostTwo, probe, 6, 0, 6666, no issue with forward, 1796616734.4931092, dijkstra-no-path-01
+routerD, forward, hostOne, hostTwo, probe, 5, 0, 2222, no issue with forward, 1796616734.4936798, dijkstra-no-path-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 0, None, no issue, packet received, 1796616734.4939032, dijkstra-no-path-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 0, 6666, no issue, echo sent, 1796616734.494471, dijkstra-no-path-01
+routerD, forward, hostTwo, hostOne, echo, 7, 0, 4444, no issue with forward, 1796616734.4948492, dijkstra-no-path-01
+routerB, forward, hostTwo, hostOne, echo, 6, 0, 3333, no issue with forward, 1796616734.4952583, dijkstra-no-path-01
+routerA, forward, hostTwo, hostOne, echo, 5, 0, 1111, no issue with forward, 1796616734.4956834, dijkstra-no-path-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 0, 3333, echo received in 4.376 ms, 1796616734.4959998, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 1, 3333, no issue, probe sent, 1796616734.9948595, dijkstra-no-path-01
+routerA, forward, hostOne, hostTwo, probe, 7, 1, 4444, no issue with forward, 1796616734.9953241, dijkstra-no-path-01
+routerB, forward, hostOne, hostTwo, probe, 6, 1, 6666, no issue with forward, 1796616734.9957578, dijkstra-no-path-01
+routerD, forward, hostOne, hostTwo, probe, 5, 1, 2222, no issue with forward, 1796616734.9962268, dijkstra-no-path-01
+01
+hostTwo, send, hostTwo, hostOne, echo, 8, 1, 6666, no issue, echo sent, 1796616734.9967608, dijkstra-no-path-01
+routerD, forward, hostTwo, hostOne, echo, 7, 1, 4444, no issue with forward, 1796616734.9970968, dijkstra-no-path-01
+routerB, forward, hostTwo, hostOne, echo, 6, 1, 3333, no issue with forward, 1796616734.997557, dijkstra-no-path-01
+routerA, forward, hostTwo, hostOne, echo, 5, 1, 1111, no issue with forward, 1796616734.9979599, dijkstra-no-path-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 1, 3333, echo received in 3.310 ms, 1796616734.9980173, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 2, 3333, no issue, probe sent, 1796616735.5007746, dijkstra-no-path-01
+routerA, forward, hostOne, hostTwo, probe, 7, 2, 4444, no issue with forward, 1796616735.501359, dijkstra-no-path-01
+routerB, forward, hostOne, hostTwo, probe, 6, 2, 6666, no issue with forward, 1796616735.5020704, dijkstra-no-path-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 2, None, no issue, packet received, 1796616735.5030894, dijkstra-no-path-01
+routerD, forward, hostOne, hostTwo, probe, 5, 2, 2222, no issue with forward, 1796616735.503307, dijkstra-no-path-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 2, 6666, no issue, echo sent, 1796616735.5037, dijkstra-no-path-01
+routerD, forward, hostTwo, hostOne, echo, 7, 2, 4444, no issue with forward, 1796616735.5040593, dijkstra-no-path-01
+routerB, forward, hostTwo, hostOne, echo, 6, 2, 3333, no issue with forward, 1796616735.5046966, dijkstra-no-path-01
+routerA, forward, hostTwo, hostOne, echo, 5, 2, 1111, no issue with forward, 1796616735.5051823, dijkstra-no-path-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 2, 3333, echo received in 5.041 ms, 1796616735.5052574, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 3, 3333, no issue, probe sent, 1796616736.0043466, dijkstra-no-path-01
+routerA, forward, hostOne, hostTwo, probe, 7, 3, 4444, no issue with forward, 1796616736.004918, dijkstra-no-path-01
+routerB, forward, hostOne, hostTwo, probe, 6, 3, 6666, no issue with forward, 1796616736.0055017, dijkstra-no-path-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 3, None, no issue, packet received, 1796616736.0061848, dijkstra-no-path-01
+routerD, forward, hostOne, hostTwo, probe, 5, 3, 2222, no issue with forward, 1796616736.0062382, dijkstra-no-path-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 3, 6666, no issue, echo sent, 1796616736.0066836, dijkstra-no-path-01
+routerD, forward, hostTwo, hostOne, echo, 7, 3, 4444, no issue with forward, 1796616736.0073466, dijkstra-no-path-01
+routerB, forward, hostTwo, hostOne, echo, 6, 3, 3333, no issue with forward, 1796616736.0076346, dijkstra-no-path-01
+routerA, forward, hostTwo, hostOne, echo, 5, 3, 1111, no issue with forward, 1796616736.007993, dijkstra-no-path-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 3, 3333, echo received in 4.018 ms, 1796616736.0082061, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 4, 3333, no issue, probe sent, 1796616736.5004296, dijkstra-no-path-01
+routerA, forward, hostOne, hostTwo, probe, 7, 4, 4444, no issue with forward, 1796616736.5008042, dijkstra-no-path-01
+routerB, forward, hostOne, hostTwo, probe, 6, 4, 6666, no issue with forward, 1796616736.5011902, dijkstra-no-path-01
+hostTwo, receive, hostOne, hostTwo, probe, 5, 4, None, no issue, packet received, 1796616736.5016344, dijkstra-no-path-01
+routerD, forward, hostOne, hostTwo, probe, 5, 4, 2222, no issue with forward, 1796616736.5017056, dijkstra-no-path-01
+hostTwo, send, hostTwo, hostOne, echo, 8, 4, 6666, no issue, echo sent, 1796616736.502294, dijkstra-no-path-01
+routerD, forward, hostTwo, hostOne, echo, 7, 4, 4444, no issue with forward, 1796616736.5028358, dijkstra-no-path-01
+routerB, forward, hostTwo, hostOne, echo, 6, 4, 3333, no issue with forward, 1796616736.5032873, dijkstra-no-path-01
+routerA, forward, hostTwo, hostOne, echo, 5, 4, 1111, no issue with forward, 1796616736.5038545, dijkstra-no-path-01
+hostOne, receive, hostTwo, hostOne, echo, 5, 4, 3333, echo received in 3.609 ms, 1796616736.5040915, dijkstra-no-path-01
+routerC, route_update, , , , , , None, topology changed; new table: {}, 1796616736.6417615, dijkstra-no-path-01
+routerB, route_update, , , , , , None, topology changed; new table: {}, 1796616736.705598, dijkstra-no-path-01
+ra-no-path-01
+routerA, route_update, , , , , , None, topology changed; new table: {'hostOne': 1111}, 1796616736.720264, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 5, 3333, no issue, probe sent, 1796616736.9999037, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 5, None, destination not in forwarding table, 1796616737.000292, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 6, 3333, no issue, probe sent, 1796616737.5020418, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 6, None, destination not in forwarding table, 1796616737.5024889, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 5, None, no echo, 1796616738.0073936, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 7, 3333, no issue, probe sent, 1796616738.008984, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 7, None, destination not in forwarding table, 1796616738.0092149, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 6, None, no echo, 1796616738.5117593, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 8, 3333, no issue, probe sent, 1796616738.5131977, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 8, None, destination not in forwarding table, 1796616738.5136716, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 7, None, no echo, 1796616739.009403, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 9, 3333, no issue, probe sent, 1796616739.010593, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 9, None, destination not in forwarding table, 1796616739.010959, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 8, None, no echo, 1796616739.5140285, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 10, 3333, no issue, probe sent, 1796616739.5146835, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 10, None, destination not in forwarding table, 1796616739.5150645, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 9, None, no echo, 1796616740.0166535, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 11, 3333, no issue, probe sent, 1796616740.0174587, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 11, None, destination not in forwarding table, 1796616740.0177603, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 10, None, no echo, 1796616740.519619, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 12, 3333, no issue, probe sent, 1796616740.5205884, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 12, None, destination not in forwarding table, 1796616740.5208876, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 11, None, no echo, 1796616741.0212796, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 13, 3333, no issue, probe sent, 1796616741.022696, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 13, None, destination not in forwarding table, 1796616741.023584, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 12, None, no echo, 1796616741.5227916, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 14, 3333, no issue, probe sent, 1796616741.5241773, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 14, None, destination not in forwarding table, 1796616741.524384, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 13, None, no echo, 1796616742.0255013, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 15, 3333, no issue, probe sent, 1796616742.0263245, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 15, None, destination not in forwarding table, 1796616742.0267048, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 14, None, no echo, 1796616742.5316887, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 16, 3333, no issue, probe sent, 1796616742.5325701, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 16, None, destination not in forwarding table, 1796616742.5330966, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 15, None, no echo, 1796616743.03433, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 17, 3333, no issue, probe sent, 1796616743.0351498, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 17, None, destination not in forwarding table, 1796616743.0357354, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 16, None, no echo, 1796616743.5415318, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 18, 3333, no issue, probe sent, 1796616743.5426357, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 18, None, destination not in forwarding table, 1796616743.54284, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 17, None, no echo, 1796616744.0453107, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 19, 3333, no issue, probe sent, 1796616744.046155, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 19, None, destination not in forwarding table, 1796616744.0464447, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 18, None, no echo, 1796616744.5508792, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 20, 3333, no issue, probe sent, 1796616744.5519166, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 20, None, destination not in forwarding table, 1796616744.5521567, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 19, None, no echo, 1796616745.051544, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 21, 3333, no issue, probe sent, 1796616745.052501, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 21, None, destination not in forwarding table, 1796616745.0529807, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 22, 3333, no issue, probe sent, 1796616745.5523202, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 22, None, destination not in forwarding table, 1796616745.5527565, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 20, None, no echo, 1796616745.6135762, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 23, 3333, no issue, probe sent, 1796616746.0483663, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 23, None, destination not in forwarding table, 1796616746.0485368, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 21, None, no echo, 1796616746.1098726, dijkstra-no-path-01
+hostOne, send, hostOne, hostTwo, probe, 8, 24, 3333, no issue, probe sent, 1796616746.5509222, dijkstra-no-path-01
+routerA, drop, hostOne, hostTwo, probe, 7, 24, None, destination not in forwarding table, 1796616746.551864, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 22, None, no echo, 1796616746.613746, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 23, None, no echo, 1796616747.0526278, dijkstra-no-path-01
+hostOne, timeout, hostOne, hostTwo, probe, 8, 24, None, no echo, 1796616747.5554771, dijkstra-no-path-01
