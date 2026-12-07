@@ -1,0 +1,14 @@
+{
+  "routerA": {
+    "routerB": 1,
+    "routerC": 2
+  },
+  "routerB": {
+  },
+  "routerC": {
+  },
+  "routerD": {
+    "routerB": 1,
+    "routerC": 2
+  }
+}
